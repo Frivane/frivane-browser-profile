@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.37-macos-stable-recovered-chain-quic-name-run-1-q0.json",
-      "sha256": "e204c52362608403f6527f46fa68405e4ea83eaaad19e9f6c3826470426ec77e",
+      "sha256": "2a04040812cc6b6760bbcc7d87aa9ca6838c1f815294e4b5ffe2a3dbc08ade7e",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.37-macos-stable-recovered-chain-quic-name-run-1-q1.json",
-      "sha256": "94c06c2e5717e709bd2cb8398d2c5a1edf737893de1c54a7f15a5c4c3a28fa3d",
+      "sha256": "aca5291d9fb97817b0107689e9691ef73be520ad0a6d78cbadc13e58153caff0",
       "surfaces": ["quic"]
     },
     {

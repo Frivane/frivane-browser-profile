@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-140.17.0-linux-esr-quic-name-run-1-q0.json",
-      "sha256": "93e4461af6b60b4bb53e7c35b5ab06579fc043bb63bb10d5ab5fc39116724737",
+      "sha256": "44c091b1dfbd6186d33b922cc82d802146a59d7f98ce7dc6249de29da6f3ca86",
       "surfaces": ["quic"]
     },
     {

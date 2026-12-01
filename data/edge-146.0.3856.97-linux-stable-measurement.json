@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-146.0.3856.97-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "8263159051bb852dc99c65b96ab781cfaf1908826beb22b43fd9350f5efa67ac",
+      "sha256": "e950b95dc8a4f42a1d48fd18281e18310c2295f72c920191701ef2f874662845",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-146.0.3856.97-linux-stable-quic-name-run-1-q1.json",
-      "sha256": "6bea30d0dd5d2d95bf4a53284b904ca3c3730c10311647df79a4b2c3642a3d2c",
+      "sha256": "613ea5cc4c9987f74b645a0562bb200ebe67e2308b350127429806d405f08d52",
       "surfaces": ["quic"]
     },
     {

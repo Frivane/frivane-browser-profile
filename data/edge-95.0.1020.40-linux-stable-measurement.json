@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-95.0.1020.40-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "42ee7045bb666fb800782d6dafc1b46d768c9d14b6c21bcade2c439108ac1d57",
+      "sha256": "8805c6b0a71257619c2ec219d047b66785f6409ec5054c0a913cb1a5d3dc5d85",
       "surfaces": ["quic"]
     },
     {

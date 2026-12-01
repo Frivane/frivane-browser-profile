@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-157.0.4341.60-macos-stable-recovered-chain-quic-name-run-1-q0.json",
-      "sha256": "c17be9ad97f9b5c465c7e90a0a050fe50a26f2843f8e8f2e406fbf12cd38bcf0",
+      "sha256": "eb0a10328dc86d085bb898185670372841f27b6ac65d483006bff92af4fe4c55",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-157.0.4341.60-macos-stable-recovered-chain-quic-name-run-1-q1.json",
-      "sha256": "454faa831d586ba4ceeb70dde1e4696b5e602789eaa1160502a407fcfbace661",
+      "sha256": "e1d33cf36722e5b2ade5b8072c45d6ba30b3b8b6969fc3ec3c50a1b66e44ef5d",
       "surfaces": ["quic"]
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-edge-157.0.4341.60-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "ceac82a7167e040bdb445b1cd7a456bb6916a8b6e2bbf65d46af1345b439591e",
+      "sha256": "c578a2cac53ddd4104d59812c0471bdbd0ac001f203b0e3bc7c43891980d8f54",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-157.0.4341.60-macos-stable-quic-name-run-1-q1.json",
-      "sha256": "714fd2705ca0f4aefc2e0aa303be511ac441fa622153bbf7bc8f4162ad624b41",
+      "sha256": "58cebf4e7a22a3563ea710e86a5e7fdc939414ef02422ba763a0d2157ad4fc21",
       "surfaces": ["quic"]
     },
     {
@@ -247,52 +247,52 @@
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-01.json",
-      "sha256": "914514c2bae9c75ac8ecbc8e9000cb8fd0985b12a8cad52235d292bc9588bf4a",
+      "sha256": "9f08137c0979c9b4485c151d9034ec3668cf1b081ccdf206e51bcc58f9aed1e4",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-02.json",
-      "sha256": "a18e5ce4ab477b361c45a17282f03c6e8533eb2ef3a3f4f91bc90b3ad98b431b",
+      "sha256": "04eacb2baef6b68db4d5cd398ef50264d0c779acdea1d81b980950ccf94c3297",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-03.json",
-      "sha256": "0c52ad6c3d7e1ee454b82bff506a34140996ac8ecce1a3a3841804143391e94e",
+      "sha256": "710b326c3c325cbbfb86dae7b793f31addd13f6c9ba7950242b24d3cb7d32c06",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-04.json",
-      "sha256": "df5cf16029ed3cd795a4384a5bed2eaff83031cb5b59f36e16642de9b1de26d8",
+      "sha256": "a7138e4c7f52dfcbbf811cb32159760b20a8e40a9c9f19b81023a05f36a52607",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-05.json",
-      "sha256": "8436acb9d2921305e2b31de96abbd7ca305706e93a34839eab96d579f5c5e0ab",
+      "sha256": "46a78c42c8fad271fda762d658ba2fceefa1d393323fb85664b2756c53f050d6",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-06.json",
-      "sha256": "a7d71eb285fab02fc5d29447d19ec78a13ce8a5f7883e5c98d70631539a06374",
+      "sha256": "dd488cd16e02b372af3c2299c04fa7934fabb4c544945c65719a67a781ed0ef0",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-07.json",
-      "sha256": "51b9419782282adb83cb4f281b322993e19b21f5c16b75d906ec647c5a95979f",
+      "sha256": "18cdbfb060cb940d3453d8cbaf78a18e1f9bdc8ad991efd1ae5fdb6f8ab05f31",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-08.json",
-      "sha256": "d3d3f0e1fc707462c1c7f8fef4b0b33ff4a72a1d0afa72300c9c8c25ba85579b",
+      "sha256": "b90da47442459fc4539315ab0e46749a03a19ea1c3683b57b23777936bb11055",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-09.json",
-      "sha256": "416b36531896cbf661499cb31abd4fbaf8fba37f64c76e38d9dbe95818abff79",
+      "sha256": "84df861b7f656acbf13767c21808c0aaab176142d9815d44b78571dfa5e8047d",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/edge-157.0.4341.60-quic-initial-10.json",
-      "sha256": "79e544a1b4ef700c7f0b70b049a7d853bb9f09f3a623057fd81da29c226fcd49",
+      "sha256": "e9de83fae3e3c6e5f940eb3cdd39fbf4bf48cbcf5bff1e2036e53d2245f7784b",
       "surfaces": ["quic"]
     }
   ],

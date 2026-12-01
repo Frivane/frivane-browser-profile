@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-150.0.3-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "63046001ac091134740f50ef268f23206959fd7d5ce61368e693319ae4d50c20",
+      "sha256": "a3654106f77be453ad1830bb54aa5e22dc2541715ef8f371ec0aa849966fff45",
       "surfaces": ["quic"]
     },
     {

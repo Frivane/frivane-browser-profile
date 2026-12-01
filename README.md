@@ -42,6 +42,9 @@ claim; source-derived, dynamic and not-captured states are distinct. Reference
 files contain sanitized wire projections and source hashes, not original PCAPs.
 Private source hashes identify custody inputs; they are not public availability
 or an independent attestation. Changed sanitized documents have their own hashes.
+Where authenticated Initial packets reconstruct the exact CRYPTO stream, public
+references omit that redundant decoded copy. Raw datagrams and decoded field
+values are preserved; fragmented and dedicated mutation references retain both.
 No secret key material is serialized; key-log parsing is separately opt-in and
 buffers are zeroized. Callers control input custody and outputs. Offline parsing
 is bounded; it does not make untrusted captures authenticated evidence.

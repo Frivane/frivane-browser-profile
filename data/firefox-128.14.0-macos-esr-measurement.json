@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-128.14.0-macos-esr-recovered-chain-quic-name-run-1-q0.json",
-      "sha256": "ffed08e6da2902af41e6a2293ffe5f452d987226756db97301bdb38309752ab5",
+      "sha256": "6157181396f339f444eb74dc273435a888cd0c01ee95274b5d87257d4eae881c",
       "surfaces": ["quic"]
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-128.14.0-macos-esr-quic-name-run-1-q0.json",
-      "sha256": "88394f53305369e88fc78f700eac7bb9859d75ea1d6593f10e8af904f15d3800",
+      "sha256": "6f8c40f507f1fa23213220ca64aefc8b81f663894756a581829bd0f1b198edf4",
       "surfaces": ["quic"]
     },
     {

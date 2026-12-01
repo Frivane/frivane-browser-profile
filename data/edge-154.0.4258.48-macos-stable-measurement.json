@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.48-macos-stable-recovered-chain-quic-name-run-1-q0.json",
-      "sha256": "9d719df11b76d966cfa5147e0a8ae3e5fa38e0b606a34c9d7878ae4fd9e8bb9a",
+      "sha256": "dda4257171ae43a181498dc584cf8fc19004f7c45cd450e831c7fa7f34183d1f",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.48-macos-stable-recovered-chain-quic-name-run-1-q1.json",
-      "sha256": "bc311af7e6fe1e08eabbcf3500a03abe2df80e13dfbc031581a6b0e9ff8143a1",
+      "sha256": "95ce02e713317c7862fa943b82a9cace41a720df5cf9bf781fc57a0f4b9485e3",
       "surfaces": ["quic"]
     },
     {
@@ -72,12 +72,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.48-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "433dbb3be5d41ad6bf03bb6db93ff91bde6f97c9128cb0879ab85b9f64ddb222",
+      "sha256": "48d86180d3ac77ee6547a11c6648845e0c5655bbbb095182069deb429e8eeb83",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-154.0.4258.48-macos-stable-quic-name-run-1-q1.json",
-      "sha256": "422f03d65a72ed68981ea671fbc52b874b5de38022fff8ab265fcab90f431bbc",
+      "sha256": "11d1dc845fbda362ee7e94d2f583ea5b8074693b8c6235c2bb1aaff414f1823e",
       "surfaces": ["quic"]
     },
     {

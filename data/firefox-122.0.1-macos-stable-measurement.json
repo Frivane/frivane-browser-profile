@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-122.0.1-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "5f984c6d567c3d25ddaf8e2c3dac3d73cb5d710e139db887dbe99fdcddbab159",
+      "sha256": "b912de49a1581386876ade624295adce0d40ccedcb5d1a0ebeb912b9f73b1ef8",
       "surfaces": ["quic"]
     },
     {

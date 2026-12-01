@@ -42,12 +42,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.4-ios-stable-campaign-with-ip-tcp-name-run-1-q0.json",
-      "sha256": "6c71c98811912519eb645f420af2fd28560ba38af3ecf8a9884802ca85c9329b",
+      "sha256": "cc5970c59785eba3cd70ec87fbef2a1d6a02245a97a2bb15826afa860d2bfb29",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.4-ios-stable-campaign-with-ip-tcp-name-run-1-q1.json",
-      "sha256": "a18ba8a89e4539b28bdc413d0efc921b9ff045591ae71b585622627761f2b419",
+      "sha256": "3e9b302ac6c3e9526af60ccacf912dc84df95e8011d5b6d38a40cbc54d5b95cb",
       "surfaces": ["quic"]
     },
     {
@@ -72,7 +72,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.4-ios-stable-campaign-tcp-name-run-1-q0.json",
-      "sha256": "feed7cc2b06e9151a9f5278430e48256e7ac9e594da501f17cf41b05c877e0b6",
+      "sha256": "e6d17d80cca68d01dfc3f5de8dd69eafc81d90cab5ee5792f62cfa405d64e2b3",
       "surfaces": ["quic"]
     }
   ],

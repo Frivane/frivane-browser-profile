@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-136.0.6008.80-linux-stable-official-rpm-quic-name-run-1-q0.json",
-      "sha256": "973598b5e6abb69591180b2a2d94f8f5c252371fe72fd7a2325193121af6f654",
+      "sha256": "723d6f1832bd387822f67fdccbd52d74a55fd3545469a695b2f4a88d72222a22",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-136.0.6008.80-linux-stable-official-rpm-quic-name-run-1-q1.json",
-      "sha256": "724e0b2cf5b7dfd7e06e475f00c0b8d6e370183019e888514a33194515a7edce",
+      "sha256": "ce699e510ee40b97202d063bf4fa3a0b15f426639b830730d9f822565547355b",
       "surfaces": ["quic"]
     },
     {

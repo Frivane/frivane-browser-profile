@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-114.0.5282.235-macos-stable-child-cleanup-retry-quic-name-run-1-q0.json",
-      "sha256": "61557ed0b5ba77fb5d8b33676d03fd626c5bde075505761884a218c82a130a63",
+      "sha256": "0a7e1a4a0a730d3283a9df43bfb9e93797e61721cff9ccd7bca82ee7dba90cb1",
       "surfaces": ["quic"]
     },
     {

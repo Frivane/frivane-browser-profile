@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-quic-name-run-1-q0.json",
-      "sha256": "6cf9ae82ae9936357e1aafa84b385873b0270c948494cd1ef8025c98cb125db5",
+      "sha256": "50fd96b04a289003d342393f1aeb92a92c166f790a5cf076fb03a50b618fc35e",
       "surfaces": ["quic"]
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-quic-name-run-1-q0.json",
-      "sha256": "f5900e46ef20dd6751047935e0b18be9bfc64e29828e093325402097f68d29a5",
+      "sha256": "02c925a67be9b8c63eeb5c163deee66c5541e013632e212c75d25ed6a939489b",
       "surfaces": ["quic"]
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-quic-name-run-1-q0.json",
-      "sha256": "0e0d41cdf79be6a170c441315d4137e132d60b87581a7d0819969ed1d4def559",
+      "sha256": "587d842bb7945cdebf70286e73357d20ee901030535ad13defaa6e3be44ac202",
       "surfaces": ["quic"]
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "cb55ee80bc44303e59c9de9d428042b613a6426f01320d3993fa79d6912c780b",
+      "sha256": "baf2299b1517d4a3db29ae38ec1b8e077294ac746574b4a2ebe5f8d17437e4c3",
       "surfaces": ["quic"]
     },
     {

@@ -2,17 +2,17 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-75.0.3969.218-linux-stable-draft29-r4-quic-name-run-1-q0.json",
-      "sha256": "83996c61df92f41b7b2ab6d782ab047d5a2df8c1b5960c4143373b80abd09f71",
+      "sha256": "c4cf4f92181a563a1751fdcdeb51ea850c10bfb7f593716070f12a97b6bdd055",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-75.0.3969.218-linux-stable-draft29-r4-quic-name-run-1-q1.json",
-      "sha256": "52010585e0a4ed0fa2301e49f0fa4138280cb7a2c08a9e716db06b47c0529c32",
+      "sha256": "fc545837abcc0aa2d50b0a659386b3e36210c8d8aa6d4bec820f4ffd574b269e",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-75.0.3969.218-linux-stable-draft29-r4-quic-name-run-1-q2.json",
-      "sha256": "bc3162ec7f6585cbfbbbc8bc5c587787cfee21ab82fdc262c04eccaca4d718be",
+      "sha256": "08c91910c9d3c14e79878f1dbee39b1169d8836caba5f9915aa14fe6a8f84471",
       "surfaces": ["quic"]
     },
     {

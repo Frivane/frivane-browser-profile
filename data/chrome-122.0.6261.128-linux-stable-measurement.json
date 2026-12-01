@@ -2,22 +2,22 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-chrome-122.0.6261.128-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "dc7b7d9924debfdad5dc5df2397649f593d658119a9d78811e907c9fbe0b9e49",
+      "sha256": "7c571efe28e2474f19e8638bc769f9a8c4fe50f9526293968e99ebe473bc5fe2",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-122.0.6261.128-linux-stable-quic-name-run-1-q1.json",
-      "sha256": "2d749a0d82ee3902fae62b416fde1228e137df3d83c2cd262de053f871817d2d",
+      "sha256": "46b085e005b9a072a112d04928bd7bdbc0c1dbeb44783c2f331235d0b8c39322",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-122.0.6261.128-linux-stable-quic-name-run-2-q0.json",
-      "sha256": "d4b5e89fbd487740e80e85184347c1abbc01efac6a8015845edb287cf1a6a9b6",
+      "sha256": "686845f23c1cac3053a574b9989ee4c2154a89978bdd53ac6156c2f5d715d384",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-122.0.6261.128-linux-stable-quic-name-run-2-q1.json",
-      "sha256": "7582e95ceb533cc5f463022d275d3812d4afec30c9f5b2b547de5386e06884cf",
+      "sha256": "094860172185cc79f841b861deb030d08491cc5d1fda63e6ae6a54b4195c85ad",
       "surfaces": ["quic"]
     },
     {

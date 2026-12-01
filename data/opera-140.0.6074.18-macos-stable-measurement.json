@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-140.0.6074.18-macos-stable-fetch-r2-quic-name-run-1-q0.json",
-      "sha256": "1f91c9cde476d69fb21674ad59c288cc221982ee1850895ff39fe9a27e31a8de",
+      "sha256": "c92999d9ee11b33df1208f127470af7beb83b3e727b71a8b6825ea46179e5f5d",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-140.0.6074.18-macos-stable-fetch-r2-quic-name-run-1-q1.json",
-      "sha256": "b16e8e3662de7481fe5f27ef64724df5135e7570b6ba0eb6619defbfc11a924e",
+      "sha256": "777fe5c0f84a3ad196e697e7af6991c4c0d47919f360df706b5dd29566285c40",
       "surfaces": ["quic"]
     },
     {
@@ -242,52 +242,52 @@
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-01.json",
-      "sha256": "2fc8c465b081bc52d0207fffa7c3938f58581e23ba2fc5e9b9c46c637810b962",
+      "sha256": "f45668b26254dcabfeb1e6e56faa1d1ca1087501aaa5df1dfc5b14a29c78d359",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-02.json",
-      "sha256": "165fdf8266d495e373e40f7b50fc03edd43924bf861086aa80086fb1e7828a1a",
+      "sha256": "79e5be12a8e763ae66070bd89b1a2116306fb495ae60b37ca6c2b84749c68e9e",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-03.json",
-      "sha256": "25a114a5a2e4e9c57641a473afa45e7ff1e026023456256197dd2f3240f426d3",
+      "sha256": "3f8793b73a059c33fa8535d51477621724b7cc4ee9f2b332ed229dbf4fb2cf71",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-04.json",
-      "sha256": "32a439c7d664c25c5edf88e6272404993d1a05d75d214d41d9ce0ed1907b60cf",
+      "sha256": "276969015329f6af0553d69e1a6ae48b34bc93613c5602e208ba56abdc0c0fc9",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-05.json",
-      "sha256": "a2830f299eb1b368b8f0cdbce93b64f02570d52de3ce62d3df2e986af6d7a0ac",
+      "sha256": "3746aaf95b5067a502dca635fbde5221a85a3c17edd3e07697f5f4a667d7504b",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-06.json",
-      "sha256": "3b6bed65b49a729f9a7e0559b49689813989a375a74ab4663e5b466ea8c302bf",
+      "sha256": "96840318adda72a8fa55c166cd610763bba1bdc5b9d7c41a351e88c0f616e41c",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-07.json",
-      "sha256": "c5c8d374139495bf8b8262bab15bc8a09306641b8fe9d3978bd43ed92424ac66",
+      "sha256": "943459a8f5e118feec2f52c597a1f55fd1f4b30fb69f3b2f4d1aaa3688caaa8b",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-08.json",
-      "sha256": "78c874ab7dd862263f9edd25ae98bd6c6208df1200ad13c27f5875d3f83ad7ff",
+      "sha256": "a46ed0e29ce52b0d0fd13023b2d9c2b8f00081cab4e481be9e838c72dfdf7442",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-09.json",
-      "sha256": "2fbc49be3998d7a90008763385b1b37660708c31ad03905181a066395afaf0ed",
+      "sha256": "a3b1f1fc836530295a8f5c92732c9dfacda9e70906d49863afe55101e4283a03",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/opera-140.0.6074.18-quic-initial-10.json",
-      "sha256": "94e6a62ba7acb05bc4557d6ccad3bdbb213d4223980fee348825a83f14a8d1ef",
+      "sha256": "4455e53928ff7e4f9cf1f90e75b5c602eb679eb19e5c096e6c35847f4e26ff7e",
       "surfaces": ["quic"]
     }
   ],

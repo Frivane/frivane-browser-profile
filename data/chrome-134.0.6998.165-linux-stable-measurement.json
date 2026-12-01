@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-public-cdp-diagnosis-quic-name-run-1-q0.json",
-      "sha256": "dec2edecd80624a5ec04e86f855a9677534c1331ce7f36264c96fb62ee97ca07",
+      "sha256": "c3ef72bc286e5981dd5d70312c6d95e20e01aefa75419e4d6d0cd3c236e8599a",
       "surfaces": ["quic"]
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-public-chain-quic-name-run-1-q0.json",
-      "sha256": "0139d1037d55ae4faed8222cf6b54230162e6b20ea068586954c2ed3216182b2",
+      "sha256": "96e2ad2c0439e26927883aac207a990e29310943777717426335caf4c7bf45d2",
       "surfaces": ["quic"]
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-public-cdp-quic-name-run-1-q0.json",
-      "sha256": "20ef41f5bf3d9c0a94a04b202b3f7e71cf579c890bf4ce6e87c615cb4cda8f7c",
+      "sha256": "6d7dee7e3e7bc7281dfe99c154f92e694d18aaa17102c51c141b3c7058bc063c",
       "surfaces": ["quic"]
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-tls12-probe-quic-name-run-1-q0.json",
-      "sha256": "5363ce7e02e3f2c8a9e03731e174e4eaa231860ce1997ed3ba4ba94e1750854b",
+      "sha256": "3fe24b96bd6203f2eecf396ccd67aa1fb12e6ef87d6274d9be757cb3bffd8c62",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-tls12-probe-quic-name-run-1-q1.json",
-      "sha256": "959de0e26470cf2bda33768c654ed804175d92989b9e61ea8c9def64e5643652",
+      "sha256": "d364ec21cd9d8c6d93c1366af0307b8529c3f20a1dd592359aa7d3a37b89d8c0",
       "surfaces": ["quic"]
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-retry-quic-name-run-1-q0.json",
-      "sha256": "eeca4bb9d1b5f5a9c84be262a1f16002149f01947501bc7b116db4da06f2a20a",
+      "sha256": "3ace51ac6716ccf6e89adba94969f8fcb93861f50ef2eb85d2e9bbeab6b49327",
       "surfaces": ["quic"]
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-launch-repair-quic-name-run-1-q0.json",
-      "sha256": "3dd6faeb70f7e747d2c7055226f62deb1b52a591e296536979b6e6cc436da1bb",
+      "sha256": "54b186654ff0e665694f188b5f35d2ad393f129f984ace36101ce76512886bde",
       "surfaces": ["quic"]
     },
     {
@@ -142,7 +142,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-ec-probe-quic-name-run-1-q0.json",
-      "sha256": "46707ab5a0daccfc60e0e88815a5a53ecd9c6add52bba2c4a38ca71ea358f437",
+      "sha256": "0fbbcfcb08d19c4fe90abfef321fc929c002e28c99dbffa90bab7a01455b1075",
       "surfaces": ["quic"]
     },
     {
@@ -157,7 +157,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-134.0.6998.165-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "6a1e7e58e54bf80d06bce78460dc6c36b34e1514502f8d82d6aa8a6669efb6ab",
+      "sha256": "48bfa9ed768727df81d4e9757495db40253fdc314b85ceea9cee0b2c9bd2485d",
       "surfaces": ["quic"]
     },
     {

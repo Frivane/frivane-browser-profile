@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-firefox-122.0.1-linux-stable-xhr-process-r2-quic-name-run-1-q0.json",
-      "sha256": "2382ff39a8599d4098097ef35b1d643945556493f93a6102c3c8bb225cd7ee63",
+      "sha256": "8419ee348468d36adfad03539819929773767bc2458ecb3e0ac69a65aba404cb",
       "surfaces": ["quic"]
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-122.0.1-linux-stable-xhr-r1-quic-name-run-1-q0.json",
-      "sha256": "2c50738a9ca721667ba86309920918c3ade146d8d217e5ae9dec27c088648374",
+      "sha256": "ac313a55b2d9dc8aca4f907d279c76efcac1768df4cd67eead4e9ed1badfc0b2",
       "surfaces": ["quic"]
     },
     {
@@ -52,7 +52,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-122.0.1-linux-stable-post-fixture-fixed-quic-name-run-1-q0.json",
-      "sha256": "7219e0a120715c0e579cc260106184bac7a1b832ba8d2bcce9f658f3562f2f2f",
+      "sha256": "b14e52d7d5936b0b770fe474df3e6fa0155ea12f31154150c14a2cbfac21f5b2",
       "surfaces": ["quic"]
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-firefox-122.0.1-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "c1ece0953dcde7d5b05c5def67ed72b80f7ce5bc59de140abd8d2e0bb504a904",
+      "sha256": "5e6c6a4fd3c35396a8e0ec510aa258eab5a26560b42ca066356d1cf4817de961",
       "surfaces": ["quic"]
     },
     {

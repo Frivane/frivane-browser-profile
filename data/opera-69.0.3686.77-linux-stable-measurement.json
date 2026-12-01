@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-69.0.3686.77-linux-stable-draft27-r5-quic-name-run-1-q0.json",
-      "sha256": "733cc48ae30ae436504cc2e3dbcde6c5e56e7c35683060c0ccee25a5e58a89cb",
+      "sha256": "256d96de5b696575308c441b601082db2ec98bd40e8c2ffa411da44833066861",
       "surfaces": ["quic"]
     },
     {

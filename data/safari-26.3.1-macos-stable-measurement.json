@@ -42,12 +42,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-q0.json",
-      "sha256": "13ac70779bb3f5d000dc314c9d8c7f4d290e06b172d5731a262b7ed4539d8284",
+      "sha256": "be282c9ef5e9222b0960ed792d0036a3a25b8d4990236f58384df9e063003497",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-q1.json",
-      "sha256": "9d92df013287609ebc55b0d81080412cc411312befca3b6fa9aa33c3681ed9e7",
+      "sha256": "51ced82db828d6cea6e786fce78a53884eb2b03553b37db439fd73b7e3e3f6fd",
       "surfaces": ["quic"]
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-q0.json",
-      "sha256": "af238913bf59a1e6f5e0adc910e994cb35d5314f54ce26251732d980557e9df7",
+      "sha256": "c31572cc71c533537d28a3e99ee5a024ffa64d1aa5ccf3d61fbc32725f195298",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-q1.json",
-      "sha256": "b67d0802943a6edb2cef45960842f85111ba18f598cd06f4bdfe436f6a38c8c7",
+      "sha256": "8ffb3b5a35724c49fccc4d3af9c662894aa595d76c58cb1e4d4bc2229bfa2fcd",
       "surfaces": ["quic"]
     },
     {

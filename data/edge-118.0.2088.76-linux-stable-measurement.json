@@ -2,22 +2,22 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-edge-118.0.2088.76-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "a2a98415de28e4117ccdc7ef4da2a9412d54781b9a85a2b5668985baa8b741b8",
+      "sha256": "06824e369fb183a1600fccaab3fe5b4b34bc26884140c16f13f67d64c778d2e5",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-118.0.2088.76-linux-stable-quic-name-run-1-q1.json",
-      "sha256": "310a3d87ddd9b252e2038f1f95271dd586e90196abce4e40a2d2832eab134586",
+      "sha256": "cc3933139a3078622eae10eb80b46bf4a3a0d3a1bec00fdc1ed80fb3bada233a",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-118.0.2088.76-linux-stable-quic-name-run-1-q2.json",
-      "sha256": "84721adaac863cf74f3e6098aae793f99bea8f32302149a9cb914f16406bbca8",
+      "sha256": "5e4c36bf7071e439f8c1b85e169a4a5c860305a902b61bf87e73be85bc9e066b",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-edge-118.0.2088.76-linux-stable-quic-name-run-1-q3.json",
-      "sha256": "9c74685a7661cfad8442ff2893b5b8709d54c913a4d5b1bc28125a8d5a5fe663",
+      "sha256": "880eedfd5d6d76deae2dc41bd78fdc4ed8235d6901ba0f537ce091585f471f34",
       "surfaces": ["quic"]
     },
     {

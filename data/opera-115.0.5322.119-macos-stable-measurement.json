@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-115.0.5322.119-macos-stable-child-cleanup-retry-quic-name-run-1-q0.json",
-      "sha256": "d4d93e451d6c601c2d9359557145909f955ec7f670e1d121091b6e052e8b2cce",
+      "sha256": "8104f41d42e24f723056363d7f2fa02186b8981de3486bb7c4ba6b6e6fc49b5c",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-115.0.5322.119-macos-stable-child-cleanup-retry-quic-name-run-1-q1.json",
-      "sha256": "d1e58037f091e9225266fddca8461ed10dfb6d1809f66261bfec1367adcb600d",
+      "sha256": "852c1bd3faba909522fd607a269a77d137a433243e6f788b576f29e45cd749b4",
       "surfaces": ["quic"]
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "file": "verification/fixtures/lines/captures-opera-115.0.5322.119-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "a7b457845e57dac75c9b6052e5dce3bb7dd92ec6b73b59c5340be319008eb41c",
+      "sha256": "9b3fafc85bf83b0e24b1bbe2b817555638802257d46a408c0b458fdc85578114",
       "surfaces": ["quic"]
     },
     {

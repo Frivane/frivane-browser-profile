@@ -7,12 +7,12 @@
     },
     {
       "file": "verification/fixtures/lines/captures-opera-75.0.3969.250-macos-stable-draft29-r4-quic-name-run-1-q1.json",
-      "sha256": "75b1e74c83ddc4375c76726034a281096409d81a58c47e305a18f59f3fd833cc",
+      "sha256": "8c87ae9f7d8f297bf0a8b5d2a9280365317c54c454b2252f39236e2d3749ee40",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-75.0.3969.250-macos-stable-draft29-r4-quic-name-run-1-q2.json",
-      "sha256": "9d7253e87b2bf4ab6020c2ff29b377bcce2bcfdafd0ff17595e86e57843e039d",
+      "sha256": "40fdc9b37bfed7915574135cb33f9ee23555d8bee99f10355702a05b9d0f7bbf",
       "surfaces": ["quic"]
     },
     {

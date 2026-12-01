@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-chrome-145.0.7632.117-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "6c343bdb2f1acbb3fc3ab872251060cdec37812652921cb78f34f8807d759d91",
+      "sha256": "fc94fee228300bda86faa7721a7be30cf724a280f8a6926a7182fa6d92222674",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-145.0.7632.117-linux-stable-quic-name-run-1-q1.json",
-      "sha256": "1baa6b1650675ad40898f3115ddce58392bcc84fb7c3062910ed5882fa00b3a5",
+      "sha256": "5eb8070d863bd9f665c16925ec4d714df1e1ce4b4a39096ea5d3758e88e06b2a",
       "surfaces": ["quic"]
     },
     {

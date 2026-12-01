@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-chrome-137.0.7151.119-linux-stable-quic-name-run-1-q0.json",
-      "sha256": "db458ea7aeceaafc2eb3d92033df6ca08097a84924e956dd1acfd17d5bc6a36e",
+      "sha256": "ecf3c736d02d5ff4126831fd567375adccf383e018e2bcf3de59c5171b8d1930",
       "surfaces": ["quic"]
     },
     {

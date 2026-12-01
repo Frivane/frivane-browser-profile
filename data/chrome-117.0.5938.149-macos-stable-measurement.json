@@ -2,22 +2,22 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-chrome-117.0.5938.149-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "833575ee52283e80910bee05895b6f95a90419e9164b1a3eb30147ec6672e5fd",
+      "sha256": "2bd14f3fb0853a11751f39ca04310d3c68db401e8cc5bc3ec1568774ac38ccce",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-117.0.5938.149-macos-stable-quic-name-run-1-q1.json",
-      "sha256": "5e180491cd88db83315185a8459780a8cec401bff85ca5d913c84ac2ea2653f1",
+      "sha256": "de1604c37d12a8d3920fac729bc4bafaf6d9f4c6326c1f8097d4fdf89c294996",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-117.0.5938.149-macos-stable-quic-name-run-1-q2.json",
-      "sha256": "5489814bb868b3860963292175d63a7d7adf755e16e941ac460187b6df0cde7e",
+      "sha256": "4fedc278176fec5af54ad0a05dfbb7af8efefa7e072dca474fc77538399b3621",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-chrome-117.0.5938.149-macos-stable-quic-name-run-1-q3.json",
-      "sha256": "4efbd1eec7082293e736ec2c984bbd2c31d767eed756a94033c2b3c251bd24ae",
+      "sha256": "5def9dd716c73ecbbdd05bf943783ac10e5a009ff56479402d86610ee8637622",
       "surfaces": ["quic"]
     },
     {

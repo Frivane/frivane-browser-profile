@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-84.0.4316.42-macos-stable-quic-name-run-1-q0.json",
-      "sha256": "3d23a9109ebc9ac0dd88aade1015148c0774dbc490d38be55ff15431a40e32e4",
+      "sha256": "865a1e5c1d9daaae570c1bfddf0b8aa36aead8f4e480e011cbf2ae2202621674",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-84.0.4316.42-macos-stable-quic-name-run-1-q1.json",
-      "sha256": "8ef90929734faefce483364e067f55e30f45a7264ce63549832b9fc2842a9d91",
+      "sha256": "8cdff9e645fbab435626a4ec76a3c1e23e445b9c5548660d5c7d722e89f9e735",
       "surfaces": ["quic"]
     },
     {

@@ -2,12 +2,12 @@
   "artifacts": [
     {
       "file": "verification/fixtures/lines/captures-opera-122.0.5643.142-linux-stable-official-format-a-quic-name-run-1-q0.json",
-      "sha256": "7263092c52070f1708f9d4b4bd662acdb6279fd416b065524ae5423725a281e1",
+      "sha256": "947997664062d7564c7556174cf6a4c0fde9835224eb4132318214da612c0711",
       "surfaces": ["quic"]
     },
     {
       "file": "verification/fixtures/lines/captures-opera-122.0.5643.142-linux-stable-official-format-a-quic-name-run-1-q1.json",
-      "sha256": "6cbff1ff9d940388ea13211613b19992ecc1ed598936158af689264a7211d634",
+      "sha256": "dc0ace3ca9becc605330a2235e7a874fc43011e8fc0412eb72fa8597e531684e",
       "surfaces": ["quic"]
     },
     {
