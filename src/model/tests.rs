@@ -157,6 +157,7 @@ fn versions_are_canonical_and_precision_is_identity() {
     assert_ne!("1.0".parse::<Version>().unwrap(), "1.0.0".parse().unwrap());
 }
 
+#[track_caller]
 fn rejects(change: impl FnOnce(&mut ProfileData)) {
     let mut data = bundled().clone().into_data();
     change(&mut data);
@@ -190,7 +191,14 @@ fn rejects_incoherent_protocols_and_provenance() {
     rejects(|d| d.tls.cipher_suites.push(0x1a1a));
     rejects(|d| d.tls.grease.extensions = 1);
     rejects(|d| {
-        d.quic.as_mut().unwrap().transport_parameters[0].value = ParameterValue::Integer(1)
+        d.quic
+            .as_mut()
+            .unwrap()
+            .transport_parameters
+            .iter_mut()
+            .find(|p| p.id == 4)
+            .unwrap()
+            .value = ParameterValue::Integer(1)
     });
     rejects(|d| {
         d.quic
