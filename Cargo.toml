@@ -10,7 +10,7 @@ documentation = "https://docs.rs/frivane-browser-profile"
 readme = "README.md"
 keywords = ["browser", "tls", "quic", "http2", "profile"]
 categories = ["network-programming", "config"]
-include = ["src/**", "data/**", "tests/**", "fixtures/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE-*", "NOTICE", "THIRD-PARTY-NOTICES.md", "licenses/**", "Cargo.toml", "Cargo.lock"]
+include = ["src/**", "data/**", "fixtures/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE-*", "NOTICE", "THIRD-PARTY-NOTICES.md", "licenses/**", "Cargo.toml", "Cargo.lock"]
 
 [features]
 default = []
