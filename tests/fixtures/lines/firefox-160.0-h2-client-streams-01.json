@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "provenance": {
+    "browser": "firefox",
+    "version": "160.0",
+    "os": "macos",
+    "captured_on": "2026-11-16",
+    "method": "independent measured line wire import",
+    "source": "line:a978df81296f128a106aa54d32ee26189a8a8f43:browser-family-firefox/fixtures/firefox-160.0-h2-client-streams.hex:sample-1",
+    "redactions": [
+      "SNI replaced with same-length reserved .invalid name",
+      "H2 authority/path/origin/referer excluded or replaced; HPACK re-encoded only after independent decode",
+      "Capture addresses and key logs excluded; Initial public protection recomputed after SNI redaction"
+    ]
+  },
+  "client_hello": null,
+  "http2_frames": "505249202a20485454502f322e300d0a0d0a534d0d0a0d0a00001804000000000000010001000000020000000000040002000000050000400000000408000000000000bf0001000000040100000000",
+  "quic_crypto": null,
+  "quic_transport_parameters": null,
+  "headers": null
+}

@@ -1,0 +1,209 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-quic-name-run-1-q0.json",
+      "sha256": "4075cc6b6801a7fa684ea7cca2fb17552197afad8f4aafb4ae46e8cce2b08847",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-quic-name-run-1-q1.json",
+      "sha256": "0b810562048a43ad8e9f7e37f4c3d18259a115baa25d7d9a2a8c652f45fa1144",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-quic-name-run-1-q2.json",
+      "sha256": "e2623bedada326e04b7b5e731ca01c9768c051848269228994b7900f8a568028",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-ip-run-1-t1.json",
+      "sha256": "8c910eff0d029e6a1fe2371b9d8dc8246155a2895f3bf6717c7932fb3553c74c",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-ip-run-1-t2.json",
+      "sha256": "e8cd6546dadbd95f7b361e9c22c2404cd49f08f79e5f4541242a379520a6b268",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-ip-run-1-h2.json",
+      "sha256": "7c0748aec392d0130fea9b02b7f36f23714f3538596f69462b5320958e69e4aa",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-name-run-1-t1.json",
+      "sha256": "f5b7d00554959c7d155ae4b40cf0e32dbb290b49a22843c7963f2a80f9e31d34",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-name-run-1-h1.json",
+      "sha256": "9df02c41df5884b0a756ba3abfd053f2327ed6c7a22f6eb281bb97956255057e",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-draft29-r4-tcp-name-run-1-t2.json",
+      "sha256": "e4d721abaa0148497caddc59f4c1254215f4a710f39a4f83b92b763635417d58",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-ip-run-1-t1.json",
+      "sha256": "079008aca1fa459a8cee4ccbac5edc75e2b5880440c4c1e04ddbc56f8ef5c30a",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-ip-run-1-t2.json",
+      "sha256": "f88f91d408a1f31e14c2c3f0af73b8af911fdf799d6a86596def7a557a441b19",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-ip-run-1-h2.json",
+      "sha256": "1300a6c383476054965aca88f5b417f6e09016684d1e5e5095cde572fd9597be",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-name-run-1-t1.json",
+      "sha256": "a5d4862787f1b1f2cadbbdfd09d3b9a50768646ce631dbdcd48d126ccb4c9626",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-name-run-1-h1.json",
+      "sha256": "b056f74acb58a75a65c854fe9f39ceee1d7f0365b96e62fef1abe2a410f9c7ad",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-74.0.3911.232-linux-stable-short-tmp-tcp-name-run-1-t2.json",
+      "sha256": "a7f2a571319efdb53e12cacea3b0901024adb1aa0f2cb0f726fb75117dffb224",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/gaps/legacy-quic-opera-74.0.3911.232-linux-stable.json",
+      "sha256": "4a773dfbe82c6b232f6db5f936f94c75b5e58873e4aa0615012a0dc195a16c9a",
+      "surfaces": ["quic"]
+    }
+  ],
+  "environment": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39 x86_64",
+  "mode": "xvfb",
+  "tcp": {
+    "extension_orders": [
+      [2570, 23, 65281, 10, 11, 35, 16, 5, 13, 18, 51, 45, 43, 27, 2570, 21],
+      [2570, 0, 23, 65281, 10, 11, 35, 16, 5, 13, 18, 51, 45, 43, 27, 2570, 21]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": []
+    },
+    "ech_extension_lengths": [],
+    "ech_kdf_aead": [],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "not_captured",
+      "value": "No hybrid/X25519 pair in the captured offer"
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [0, 10, 16, 13, 51, 45, 43, 65445]
+        ],
+        "key_share_lengths": [
+          [29, 32]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": []
+        },
+        "ech_extension_lengths": [],
+        "ech_kdf_aead": [],
+        "record_size_limit": {
+          "status": "observed",
+          "value": null
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": []
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "not_captured",
+          "value": "No hybrid/X25519 pair in the captured offer"
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [1, 3, 4, 5, 6, 7, 8, 9, 32, 15, 12585, 18258, 1886267003640717611],
+        [1, 3, 4, 5, 6, 7, 8, 9, 32, 15, 12585, 18258, 661398250573303434],
+        [1, 3, 4, 5, 6, 7, 8, 9, 32, 15, 12585, 18258, 3016269793185488611]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": [
+          [1886267003640717611, 13],
+          [661398250573303434, 2],
+          [3016269793185488611, 10]
+        ]
+      },
+      "version_information": [],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1350,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 1,
+            "packet_number_length": 1,
+            "version": 4278190109,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 300
+              },
+              {
+                "kind": "padding",
+                "length": 1011
+              }
+            ],
+            "trailing_zero_bytes": 0
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": []
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

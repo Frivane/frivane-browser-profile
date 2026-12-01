@@ -1,0 +1,18 @@
+frivane-browser-profile
+
+Derived from AEGIS browser profile, fingerprint and offline verification sources.
+Original copyright and dual MIT / Apache-2.0 licensing are retained in LICENSE-MIT
+and LICENSE-APACHE. Standalone changes remove product admission policy, combine
+public data/parsing modules, rename paths, sanitize fixture provenance and add a
+one-way QUIC data adapter. No claim of backend/browser wire equivalence is made.
+
+Protocol implementations reference TLS, HTTP/2, HTTP/3, QUIC and QPACK standards.
+Fingerprint conventions are retained from the original implementation. No raw
+capture or upstream external implementation is included as profile evidence.
+Dependency notices and original legal texts are indexed in licenses/INDEX.json.
+
+Original module notices are preserved verbatim in licenses/project-source/.
+JA3/JA3S names and ideas originate with Salesforce JA3; JA4 and JA4H names
+and layouts originate with FoxIO. The original Rust implementation is independent;
+no FoxIO source implementation is included. Akamai H2 notation is independently
+encoded from ordered protocol components. Browser names do not imply affiliation.

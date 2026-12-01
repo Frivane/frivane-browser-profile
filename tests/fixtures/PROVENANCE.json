@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "kind": "sanitized real browser observations",
+  "files": {
+    "chrome157-tcp.json": {
+      "sha256": "cfb513e4558dd715111303c4cd0758d12176dd07eedf377ee20b62862d136b82",
+      "bytes": 4368
+    },
+    "chrome157-quic.json": {
+      "sha256": "f44f0e4df7bace84c1814b8dc6ec3e983f863e0122b6eb88cd6b8460cc519d01",
+      "bytes": 4390
+    },
+    "chrome157-h2.json": {
+      "sha256": "6061d29babf4ff576eaf0a8ce16e63f97694cc8370dc5198c31f370c392e2a58",
+      "bytes": 2046
+    },
+    "chrome157-headed-h2.json": {
+      "sha256": "d54d6feccfccafbe8670657cd5374804ded4e457369b4bc5d523acbbc9eb762f",
+      "bytes": 1838,
+      "browser_executable_sha256": "f60cb86024464df9740504a1584b605c2b3cf107625ff11e1da22c875c1627e8",
+      "scope": "headed CfT 157.0.8103.78 Linux/Xvfb; TLS listener; group-denied dumpcap; not exact .38 profile build"
+    }
+  },
+  "notes": [
+    "SNI redaction preserves byte length and all fingerprint fields",
+    "QUIC CRYPTO independently authenticated with acquisition parser; verifier tests parse its semantic fields",
+    "Navigation differs from the legacy fetch POST header profile; this is an expected negative measurement"
+  ]
+}

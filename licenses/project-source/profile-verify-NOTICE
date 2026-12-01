@@ -1,0 +1,8 @@
+Project code is offered under MIT OR Apache-2.0; see the included license files.
+No third-party implementation code is vendored in this crate.
+Protocol definitions: IETF TLS, HTTP/2, HPACK, QUIC RFCs 8446, 9113, 7541,
+9000, 9001, 9369 and GREASE RFC 8701. The RFC 9001 test packet is attributed
+in tests/fixtures/README.md. JA4 and JA4H names/field layouts originate with
+FoxIO; Akamai HTTP/2 fingerprint notation originates with Akamai research.
+The algorithms here were independently implemented from field definitions.
+Dependencies retain their own licenses; Cargo.lock records resolved versions.

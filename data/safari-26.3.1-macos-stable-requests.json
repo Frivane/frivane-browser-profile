@@ -1,0 +1,253 @@
+{
+  "status": "observed",
+  "value": [
+    {
+      "kind": "navigation",
+      "stream_id": 1,
+      "pseudo_header_order": [":method", ":scheme", ":authority", ":path"],
+      "headers": [
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "document"
+          }
+        },
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15"
+          }
+        },
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "none"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "navigate"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=0, i"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": null
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": null
+      }
+    },
+    {
+      "kind": "fetch_post",
+      "stream_id": 3,
+      "pseudo_header_order": [":method", ":scheme", ":authority", ":path"],
+      "headers": [
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "*/*"
+          }
+        },
+        {
+          "name": "content-type",
+          "value": {
+            "status": "observed",
+            "value": "text/plain"
+          }
+        },
+        {
+          "name": "origin",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "same-origin"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "cors"
+          }
+        },
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15"
+          }
+        },
+        {
+          "name": "referer",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "empty"
+          }
+        },
+        {
+          "name": "content-length",
+          "value": {
+            "status": "observed",
+            "value": "1"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=3, i"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": null
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": null
+      }
+    },
+    {
+      "kind": "image",
+      "stream_id": 5,
+      "pseudo_header_order": [":method", ":scheme", ":authority", ":path"],
+      "headers": [
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "image"
+          }
+        },
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15"
+          }
+        },
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "*/*"
+          }
+        },
+        {
+          "name": "referer",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "same-origin"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "no-cors"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=3, i"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": null
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": null
+      }
+    }
+  ]
+}

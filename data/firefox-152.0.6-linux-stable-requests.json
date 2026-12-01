@@ -1,0 +1,300 @@
+{
+  "status": "observed",
+  "value": [
+    {
+      "kind": "navigation",
+      "stream_id": 3,
+      "pseudo_header_order": [":method", ":path", ":authority", ":scheme"],
+      "headers": [
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
+          }
+        },
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        },
+        {
+          "name": "upgrade-insecure-requests",
+          "value": {
+            "status": "observed",
+            "value": "1"
+          }
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "document"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "navigate"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "none"
+          }
+        },
+        {
+          "name": "sec-fetch-user",
+          "value": {
+            "status": "observed",
+            "value": "?1"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=0, i"
+          }
+        },
+        {
+          "name": "te",
+          "value": {
+            "status": "observed",
+            "value": "trailers"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": {
+          "exclusive": false,
+          "dependency": 0,
+          "weight": 41
+        }
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": 12451840
+      }
+    },
+    {
+      "kind": "fetch_post",
+      "stream_id": 5,
+      "pseudo_header_order": [":method", ":path", ":authority", ":scheme"],
+      "headers": [
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
+          }
+        },
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "*/*"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        },
+        {
+          "name": "referer",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "content-type",
+          "value": {
+            "status": "observed",
+            "value": "text/plain"
+          }
+        },
+        {
+          "name": "content-length",
+          "value": {
+            "status": "observed",
+            "value": "1"
+          }
+        },
+        {
+          "name": "origin",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "empty"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "cors"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "same-origin"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=4"
+          }
+        },
+        {
+          "name": "te",
+          "value": {
+            "status": "observed",
+            "value": "trailers"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": {
+          "exclusive": false,
+          "dependency": 0,
+          "weight": 21
+        }
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": 12451840
+      }
+    },
+    {
+      "kind": "image",
+      "stream_id": 7,
+      "pseudo_header_order": [":method", ":path", ":authority", ":scheme"],
+      "headers": [
+        {
+          "name": "user-agent",
+          "value": {
+            "status": "observed",
+            "value": "Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
+          }
+        },
+        {
+          "name": "accept",
+          "value": {
+            "status": "observed",
+            "value": "image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+          }
+        },
+        {
+          "name": "accept-language",
+          "value": {
+            "status": "observed",
+            "value": "en-US,en;q=0.9"
+          }
+        },
+        {
+          "name": "accept-encoding",
+          "value": {
+            "status": "observed",
+            "value": "gzip, deflate, br, zstd"
+          }
+        },
+        {
+          "name": "referer",
+          "value": {
+            "status": "dynamic",
+            "value": "Request endpoint or origin"
+          }
+        },
+        {
+          "name": "sec-fetch-dest",
+          "value": {
+            "status": "observed",
+            "value": "image"
+          }
+        },
+        {
+          "name": "sec-fetch-mode",
+          "value": {
+            "status": "observed",
+            "value": "no-cors"
+          }
+        },
+        {
+          "name": "sec-fetch-site",
+          "value": {
+            "status": "observed",
+            "value": "same-origin"
+          }
+        },
+        {
+          "name": "priority",
+          "value": {
+            "status": "observed",
+            "value": "u=6"
+          }
+        },
+        {
+          "name": "te",
+          "value": {
+            "status": "observed",
+            "value": "trailers"
+          }
+        }
+      ],
+      "priority": {
+        "status": "observed",
+        "value": {
+          "exclusive": false,
+          "dependency": 0,
+          "weight": 21
+        }
+      },
+      "stream_window_increment": {
+        "status": "observed",
+        "value": 12451840
+      }
+    }
+  ]
+}

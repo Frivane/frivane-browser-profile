@@ -1,0 +1,43 @@
+[package]
+name = "frivane-browser-profile"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+license = "MIT OR Apache-2.0"
+description = "Measured browser profiles with explicit provenance, capture gaps and optional offline verification"
+repository = "https://github.com/Frivane/frivane-browser-profile"
+documentation = "https://docs.rs/frivane-browser-profile"
+readme = "README.md"
+keywords = ["browser", "tls", "quic", "http2", "profile"]
+categories = ["network-programming", "config"]
+include = ["src/**", "data/**", "tests/**", "fixtures/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE-*", "NOTICE", "THIRD-PARTY-NOTICES.md", "licenses/**", "Cargo.toml", "Cargo.lock"]
+
+[features]
+default = []
+serde = []
+verify = ["dep:rand", "dep:md5", "dep:hex", "dep:hkdf", "dep:aes", "dep:aes-gcm", "dep:httlib-hpack", "dep:httlib-huffman"]
+capture = ["verify", "dep:chacha20", "dep:chacha20poly1305", "dep:zeroize"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+toml = "0.8"
+rand = { version = "0.8", optional = true }
+md5 = { version = "0.7", optional = true }
+hex = { version = "0.4", optional = true }
+hkdf = { version = "0.12", optional = true }
+aes = { version = "0.8", optional = true }
+aes-gcm = { version = "0.10", optional = true }
+httlib-hpack = { version = "0.1", optional = true }
+httlib-huffman = { version = "0.3", optional = true }
+chacha20 = { version = "0.9", optional = true }
+chacha20poly1305 = { version = "0.10", optional = true }
+zeroize = { version = "1", optional = true }
+
+[dev-dependencies]
+getrandom = "0.2"
+
+[[example]]
+name = "verify"
+required-features = ["capture"]

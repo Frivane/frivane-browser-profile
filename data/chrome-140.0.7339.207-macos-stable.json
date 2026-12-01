@@ -1,0 +1,509 @@
+{
+  "schema": 2,
+  "id": {
+    "browser": "chrome",
+    "version": "140.0.7339.207",
+    "os": "macos",
+    "channel": "stable"
+  },
+  "provenance": {
+    "source": "verification/fixtures/lines/captures-chrome-140.0.7339.207-macos-stable-quic-name-run-1-q0.json",
+    "measured_on": "2026-11-28",
+    "browser": "chrome",
+    "version": "140.0.7339.207",
+    "os": "macos"
+  },
+  "source_content_id": null,
+  "tls": {
+    "cipher_suites": [4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172, 156, 157, 47, 53],
+    "supported_versions": [772, 771],
+    "groups": [4588, 29, 23, 24],
+    "key_shares": [4588, 29],
+    "signature_algorithms": [1027, 2052, 1025, 1283, 2053, 1281, 2054, 1537],
+    "certificate_compression": [2],
+    "extensions": [
+      {
+        "id": 65037,
+        "requires_server_name": false,
+        "body": {
+          "status": "dynamic",
+          "value": "Connection-dependent bytes omitted from structural capture"
+        }
+      },
+      {
+        "id": 13,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [0, 16, 4, 3, 8, 4, 4, 1, 5, 3, 8, 5, 5, 1, 8, 6, 6, 1]
+        }
+      },
+      {
+        "id": 5,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [1, 0, 0, 0, 0]
+        }
+      },
+      {
+        "id": 17613,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [0, 3, 2, 104, 50]
+        }
+      },
+      {
+        "id": 16,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [0, 12, 2, 104, 50, 8, 104, 116, 116, 112, 47, 49, 46, 49]
+        }
+      },
+      {
+        "id": 0,
+        "requires_server_name": true,
+        "body": {
+          "status": "dynamic",
+          "value": "Connection-dependent bytes omitted from structural capture"
+        }
+      },
+      {
+        "id": 45,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [1, 1]
+        }
+      },
+      {
+        "id": 18,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": []
+        }
+      },
+      {
+        "id": 43,
+        "requires_server_name": false,
+        "body": {
+          "status": "dynamic",
+          "value": "Contains connection-specific GREASE; structured non-GREASE values retained"
+        }
+      },
+      {
+        "id": 65281,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [0]
+        }
+      },
+      {
+        "id": 11,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [1, 0]
+        }
+      },
+      {
+        "id": 51,
+        "requires_server_name": false,
+        "body": {
+          "status": "dynamic",
+          "value": "Connection-dependent bytes omitted from structural capture"
+        }
+      },
+      {
+        "id": 27,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": [2, 0, 2]
+        }
+      },
+      {
+        "id": 23,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": []
+        }
+      },
+      {
+        "id": 10,
+        "requires_server_name": false,
+        "body": {
+          "status": "dynamic",
+          "value": "Contains connection-specific GREASE; structured non-GREASE values retained"
+        }
+      },
+      {
+        "id": 35,
+        "requires_server_name": false,
+        "body": {
+          "status": "observed",
+          "value": []
+        }
+      }
+    ],
+    "extension_order": {
+      "kind": "permuted"
+    },
+    "alpn": ["h2", "http/1.1"],
+    "grease": {
+      "cipher": true,
+      "extensions": 2,
+      "group": true,
+      "version": true,
+      "key_share": true,
+      "signature_algorithm": false
+    },
+    "ech": "grease",
+    "alps": {
+      "codepoint": 17613,
+      "protocols": ["h2"]
+    }
+  },
+  "http2": {
+    "settings": [
+      {
+        "id": 1,
+        "value": 65536
+      },
+      {
+        "id": 2,
+        "value": 0
+      },
+      {
+        "id": 4,
+        "value": 6291456
+      },
+      {
+        "id": 6,
+        "value": 262144
+      },
+      {
+        "id": 27162,
+        "value": 708415654
+      }
+    ],
+    "connection_window_increment": 15663105,
+    "headers_priority": {
+      "exclusive": true,
+      "dependency": 0,
+      "weight": 255
+    },
+    "pseudo_header_order": [":method", ":authority", ":scheme", ":path"]
+  },
+  "quic": {
+    "tls": {
+      "cipher_suites": [4865, 4866, 4867],
+      "supported_versions": [772],
+      "groups": [4588, 29, 23, 24],
+      "key_shares": [4588, 29],
+      "signature_algorithms": [1027, 2052, 1025, 1283, 2053, 1281, 2054, 1537, 513],
+      "certificate_compression": [2],
+      "extensions": [
+        {
+          "id": 16,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [0, 3, 2, 104, 51]
+          }
+        },
+        {
+          "id": 43,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [2, 3, 4]
+          }
+        },
+        {
+          "id": 0,
+          "requires_server_name": true,
+          "body": {
+            "status": "dynamic",
+            "value": "Connection-dependent bytes omitted from structural capture"
+          }
+        },
+        {
+          "id": 17613,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [0, 3, 2, 104, 51]
+          }
+        },
+        {
+          "id": 65037,
+          "requires_server_name": false,
+          "body": {
+            "status": "dynamic",
+            "value": "Connection-dependent bytes omitted from structural capture"
+          }
+        },
+        {
+          "id": 13,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [0, 18, 4, 3, 8, 4, 4, 1, 5, 3, 8, 5, 5, 1, 8, 6, 6, 1, 2, 1]
+          }
+        },
+        {
+          "id": 27,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [2, 0, 2]
+          }
+        },
+        {
+          "id": 10,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [0, 8, 17, 236, 0, 29, 0, 23, 0, 24]
+          }
+        },
+        {
+          "id": 51,
+          "requires_server_name": false,
+          "body": {
+            "status": "dynamic",
+            "value": "Connection-dependent bytes omitted from structural capture"
+          }
+        },
+        {
+          "id": 45,
+          "requires_server_name": false,
+          "body": {
+            "status": "observed",
+            "value": [1, 1]
+          }
+        },
+        {
+          "id": 57,
+          "requires_server_name": false,
+          "body": {
+            "status": "dynamic",
+            "value": "Connection-dependent bytes omitted from structural capture"
+          }
+        }
+      ],
+      "extension_order": {
+        "kind": "fixed"
+      },
+      "alpn": ["h3"],
+      "grease": {
+        "cipher": false,
+        "extensions": 0,
+        "group": false,
+        "version": false,
+        "key_share": false,
+        "signature_algorithm": false
+      },
+      "ech": "grease",
+      "alps": {
+        "codepoint": 17613,
+        "protocols": ["h3"]
+      }
+    },
+    "transport_parameters": [
+      {
+        "id": 5,
+        "value": {
+          "kind": "integer",
+          "value": 6291456
+        }
+      },
+      {
+        "id": 4,
+        "value": {
+          "kind": "integer",
+          "value": 15728640
+        }
+      },
+      {
+        "id": 32,
+        "value": {
+          "kind": "integer",
+          "value": 65536
+        }
+      },
+      {
+        "id": 9,
+        "value": {
+          "kind": "integer",
+          "value": 103
+        }
+      },
+      {
+        "id": 3,
+        "value": {
+          "kind": "integer",
+          "value": 1472
+        }
+      },
+      {
+        "id": 18258,
+        "value": {
+          "kind": "bytes",
+          "value": [0, 0, 0, 1]
+        }
+      },
+      {
+        "id": 1,
+        "value": {
+          "kind": "integer",
+          "value": 30000
+        }
+      },
+      {
+        "id": 6,
+        "value": {
+          "kind": "integer",
+          "value": 6291456
+        }
+      },
+      {
+        "id": 17,
+        "value": {
+          "kind": "dynamic",
+          "value": "Connection-specific bytes; exact source retained"
+        }
+      },
+      {
+        "id": 15,
+        "value": {
+          "kind": "dynamic",
+          "value": "Connection-specific bytes; exact source retained"
+        }
+      },
+      {
+        "id": 8,
+        "value": {
+          "kind": "integer",
+          "value": 100
+        }
+      },
+      {
+        "id": 7,
+        "value": {
+          "kind": "integer",
+          "value": 6291456
+        }
+      }
+    ],
+    "transport_order": {
+      "kind": "permuted"
+    },
+    "legacy_recipe": null,
+    "http3_settings": {
+      "status": "not_captured",
+      "value": "No authenticated HTTP/3 SETTINGS measurement"
+    }
+  },
+  "headers": [
+    {
+      "name": "sec-ch-ua",
+      "value": {
+        "status": "observed",
+        "value": "\"Not=A?Brand\";v=\"24\", \"Chromium\";v=\"140\""
+      }
+    },
+    {
+      "name": "sec-ch-ua-mobile",
+      "value": {
+        "status": "observed",
+        "value": "?0"
+      }
+    },
+    {
+      "name": "sec-ch-ua-platform",
+      "value": {
+        "status": "observed",
+        "value": "\"macOS\""
+      }
+    },
+    {
+      "name": "accept-language",
+      "value": {
+        "status": "observed",
+        "value": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "name": "upgrade-insecure-requests",
+      "value": {
+        "status": "observed",
+        "value": "1"
+      }
+    },
+    {
+      "name": "user-agent",
+      "value": {
+        "status": "observed",
+        "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "name": "accept",
+      "value": {
+        "status": "observed",
+        "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+      }
+    },
+    {
+      "name": "sec-fetch-site",
+      "value": {
+        "status": "observed",
+        "value": "none"
+      }
+    },
+    {
+      "name": "sec-fetch-mode",
+      "value": {
+        "status": "observed",
+        "value": "navigate"
+      }
+    },
+    {
+      "name": "sec-fetch-user",
+      "value": {
+        "status": "observed",
+        "value": "?1"
+      }
+    },
+    {
+      "name": "sec-fetch-dest",
+      "value": {
+        "status": "observed",
+        "value": "document"
+      }
+    },
+    {
+      "name": "accept-encoding",
+      "value": {
+        "status": "observed",
+        "value": "gzip, deflate, br, zstd"
+      }
+    },
+    {
+      "name": "priority",
+      "value": {
+        "status": "observed",
+        "value": "u=0, i"
+      }
+    }
+  ],
+  "not_captured": ["Real ECH, resumption/HRR, installed-profile experiments and headed HTTP identity are not established", "This is measured profile data, not a release qualification or a network backend", "Endpoint and connection-dependent bytes are omitted; no adjacent version/OS projection"],
+  "measurements": null
+}

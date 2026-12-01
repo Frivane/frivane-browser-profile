@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-chrome-120.0.6099.109-macos-stable-public-chain-tcp-name-run-1-t1.json",
+      "sha256": "bd84b87d1ccdc3bb97a1711445c26eecc5d87e629712672829c731d602e54c61",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-chrome-120.0.6099.109-macos-stable-gui-bootstrap-tcp-name-run-1-t1.json",
+      "sha256": "fbeaa6b523bfa30f510bbb58f20fed8ce8c8c77d8d8730e0c7629eccca1af4a1",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-chrome-120.0.6099.109-macos-stable-gui-bootstrap-tcp-name-run-1-t2.json",
+      "sha256": "929dfcb7e2c43369059c884cfce2765398326023d8312b42864c2d374ae68fa6",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-chrome-120.0.6099.109-macos-stable-gui-bootstrap-tcp-name-run-1-t3.json",
+      "sha256": "eb92239d435886b81598f19a610f84fc488ce55eb3cb8f899a033e8d64b67fdc",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-chrome-120.0.6099.109-macos-stable-gui-bootstrap-tcp-name-run-1-t4.json",
+      "sha256": "d09d68f64ce45f48370370b46b154a6119060aa3486f505d11022874abd52015",
+      "surfaces": ["tcp"]
+    }
+  ],
+  "environment": "macOS-26.3.1-arm64-arm-64bit-Mach-O arm64",
+  "mode": "headless",
+  "tcp": {
+    "extension_orders": [
+      [2570, 16, 51, 27, 18, 43, 17513, 0, 65281, 35, 65037, 10, 5, 45, 11, 13, 23, 2570],
+      [2570, 51, 13, 18, 43, 23, 27, 11, 5, 17513, 45, 10, 65037, 0, 35, 16, 65281, 2570],
+      [2570, 45, 11, 65037, 10, 43, 5, 51, 35, 16, 27, 17513, 0, 23, 65281, 18, 13, 2570],
+      [2570, 65037, 11, 51, 45, 13, 5, 43, 35, 65281, 10, 18, 23, 17513, 27, 0, 16, 2570],
+      [2570, 23, 10, 65281, 45, 35, 16, 0, 11, 13, 5, 65037, 17513, 18, 51, 43, 27, 2570]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [25497, 1216],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": [
+        [1, 1, 32, 240],
+        [1, 1, 32, 208]
+      ]
+    },
+    "ech_extension_lengths": [282, 250],
+    "ech_kdf_aead": [
+      [1, 1]
+    ],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "not_captured",
+      "value": "Legacy draft hybrid layout is not interpreted; raw shares and lengths retained"
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "not_captured",
+    "value": "Capture attempt did not establish H2 navigation and fetch POST"
+  },
+  "quic": {
+    "status": "not_captured",
+    "value": "No authenticated complete QUIC Initial captured"
+  },
+  "client_hints": {
+    "status": "not_captured",
+    "value": "Capture attempt did not establish H2 navigation and fetch POST"
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No HTTP/3 SETTINGS capture; Initial packets do not establish HTTP/3 behavior"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "profile": "opera-68.0.3618.173-linux-stable",
+  "status": "tooling_gap",
+  "observed_version_labels": ["Q046"],
+  "scope": "Version label only. Legacy QUIC_CRYPTO is outside the authenticated TLS QUIC decoder. No absence or decoded fingerprint claim.",
+  "sources": [
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-01.bin",
+      "sha256": "100afc99f0796eaf83a00296bf5513183e5c8e248af60d806ed95b2f58a39efc",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-02.bin",
+      "sha256": "38efa8fe9beba516827a9865620e83f0a18814a25d9b8371a71d9b5818a0ec4f",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-03.bin",
+      "sha256": "0c4d532bc9e8a479c606cbe7afab64d012a591eed7a6e9aa07899e16c9b56a79",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-04.bin",
+      "sha256": "bb1c075089cd4238cb8c8e567d925337d83dd4b6b5bed0c6cf6da8d2eff735eb",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-05.bin",
+      "sha256": "f22c0c57892a3a90cbdf903f7b1e63cf4b93fec22f165a2007cc51b55181e9d1",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-06.bin",
+      "sha256": "54c173eddf5794f13dccd3f948700b3043e1ff5016b660d058a745554c2f9a47",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-07.bin",
+      "sha256": "57b153f690c2b581a7e61f03f0b0fc66435688acae5a871ad9f045169042f69e",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-08.bin",
+      "sha256": "4f11f532a243455f6d9c0d39530ee5dbf15086c773422bee9b660d01f96a0ccc",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-09.bin",
+      "sha256": "6e1cffdc3f49489c4850befe2e3e4a3094430150583b850d84b623292a4d088b",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-10.bin",
+      "sha256": "117b4831e409a1116efa3142387663dc5f88704b78bfeaafff6c6c6c30484f2a",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-11.bin",
+      "sha256": "c78896d3c4f4838eb4730971629c8bf024c969b6e37c2b5833dbd4de0921fed2",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/quic-name-run-1/udp-12.bin",
+      "sha256": "d9c13dae6c89d10456bdcf3b0e16cd1be1cb8c1e149271bc9ecd20bdd96067d4",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-draft27-r5/receipt.json",
+      "receipt_sha256": "0ad700a121918d7b5054afd32f76bfbaef0dda5cf3ed51357a6949608502ca2c",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-01.bin",
+      "sha256": "b7f6c4dd8af6696c9d540316870719b7f15ada1c8363bc76e386924f2eb67b5e",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-02.bin",
+      "sha256": "14247b22a8cfeda1fe16a861d2e714b7293a128ecb64a96749466c190c47b7d3",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-03.bin",
+      "sha256": "0398b0c20515cdc368795636d6a1982a2941be8b19fb899509ffa8f3e252160a",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-04.bin",
+      "sha256": "17c24f5f87b60e89f85167d9e5c36bcc56c89a859b6a7aacdd5591ba35fe25cb",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-05.bin",
+      "sha256": "f162765fb1f1ef438a3793058ce6f392b39f7ecc3235737ce18691481c5dc7de",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-06.bin",
+      "sha256": "d1463fc5cd085f79c9ba58b3eed199027bd98f3be6b00567ef00cabc937cdf6e",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-07.bin",
+      "sha256": "fcaa40026510c687916a80ab090900ab1832be2f5e647d3e45da63575da12abe",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-08.bin",
+      "sha256": "9668b735c686621fe9ef051f4cc96bdab2429450d6b48b4d425692b6402d599f",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-09.bin",
+      "sha256": "e2b6487ad0c63279ad7784c3cd836ace450a3442974046d87b791823e309b562",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-10.bin",
+      "sha256": "23ebee41a05d29856bcaa4ce71d636fdf45b14961726cff2b96db61768262c2c",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-11.bin",
+      "sha256": "2cef69404c17de88670a3b8f80f58cb50677b078f33e06869fd0e0e3f6b9bb60",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    },
+    {
+      "file": "raw/opera-68.0.3618.173-linux-stable-short-tmp/quic-name-run-1/udp-12.bin",
+      "sha256": "05b6d91e721f46fd53743f8b4ff3b90304d311032c0c46f455fc1c23366b08ae",
+      "version_label": "Q046",
+      "receipt": "raw/opera-68.0.3618.173-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "e1aafb23f70269b3bdf0b2960e16d58a7c133382465b1be09c7f13782afba7b6",
+      "distribution_sha256": "91347e925ac1067edca16981bb5316350781bb0ae32bb7ba9d15d203cc8db76b"
+    }
+  ]
+}

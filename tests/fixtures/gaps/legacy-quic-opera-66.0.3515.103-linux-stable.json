@@ -1,0 +1,104 @@
+{
+  "profile": "opera-66.0.3515.103-linux-stable",
+  "status": "tooling_gap",
+  "observed_version_labels": ["Q046"],
+  "scope": "Version label only. Legacy QUIC_CRYPTO is outside the authenticated TLS QUIC decoder. No absence or decoded fingerprint claim.",
+  "sources": [
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-01.bin",
+      "sha256": "33fed9530d1f47179c758e2bdd6157009b1682ff1bddcd2b8b9b10e0b20bf88f",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-02.bin",
+      "sha256": "f2826627430466a75caed9b7b02a1fc8a282d4dc1108db8d3ba2a895cf660727",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-03.bin",
+      "sha256": "aedd5c866b4dfbd3a40fce40a52848da8756a6958093c13a6d8918dfe3cd32be",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-04.bin",
+      "sha256": "d95c63b627ee40cb2a08bd3d108057f17d7d8925794607a8dc32d1a47eb4d253",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-05.bin",
+      "sha256": "3150fde5aae468d4699b328d1326070db833258a31c81a482cdd8e7ffc93912f",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-06.bin",
+      "sha256": "df0b11576b9671bcf506b1a6100f2efe17b2ce6c65b96a1b2d196912a714fad4",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-07.bin",
+      "sha256": "f10066eb9f9cc974f54640394e9293e5ca28fb300f47c0cb15bd7c20ee92f9b5",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-08.bin",
+      "sha256": "30b896918f1ca13534c785c47bdc6286cfee0a9e44f03da5cafbde737c9f1cca",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-09.bin",
+      "sha256": "92cd03a95cd35df4f15c1e26e5fb98031cbd0099fb53c7bb6475afd6d7b37612",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-10.bin",
+      "sha256": "627aa27ea31cca498d8d42b9a1f3520db9e2b1ee2aaaecb3653439a15f795e0f",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-11.bin",
+      "sha256": "47432145802a19f34d4e5de1f23061be219454362a4e80bb8d26707314481aae",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    },
+    {
+      "file": "raw/opera-66.0.3515.103-linux-stable-short-tmp/quic-name-run-1/udp-12.bin",
+      "sha256": "edfb5fc2d5407fe85a3437159c708158c4d89bc1c0a833e18ef5f46d110d4d25",
+      "version_label": "Q046",
+      "receipt": "raw/opera-66.0.3515.103-linux-stable-short-tmp/receipt.json",
+      "receipt_sha256": "d39a82a9b371cad5610d81c6388a63aad3d3e64681de0bb87398b81535a5c24a",
+      "distribution_sha256": "6d561ef2bb8383bf3181d2e51343d94dfd1c71941da21c703d2064b3f424e9a0"
+    }
+  ]
+}

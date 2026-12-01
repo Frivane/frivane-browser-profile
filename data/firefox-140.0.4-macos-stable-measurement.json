@@ -1,0 +1,293 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-quic-name-run-1-q0.json",
+      "sha256": "6cf9ae82ae9936357e1aafa84b385873b0270c948494cd1ef8025c98cb125db5",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-tcp-ip-run-1-t1.json",
+      "sha256": "d63deb295936ea44a194b361ae42bc09bf075260da831bfc6debf6cd341367be",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-tcp-ip-run-1-h1.json",
+      "sha256": "13312e9c2328e9699e88341215e278f5e7c847cc71d26b93785d5d848b7a7509",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-tcp-name-run-1-t1.json",
+      "sha256": "70d460d6f12d71fef93fe25ef62f582d5d3245aba97b340041a4126974e03d43",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-public-chain-tcp-name-run-1-h1.json",
+      "sha256": "b3baf4e1d20a7c0027a3e56cb7934cf1e956cb0e9c8420b9c9b1b9f1808e55d7",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-quic-name-run-1-q0.json",
+      "sha256": "f5900e46ef20dd6751047935e0b18be9bfc64e29828e093325402097f68d29a5",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-ip-run-1-t1.json",
+      "sha256": "1b55925da2af2b4c0aae14d19caf21dc11e70f39e42b4f357d24fde579b52b5c",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-ip-run-1-t2.json",
+      "sha256": "5f9b9fcf1aa6273971bb9b53fbafe32da1434244520b09b68f5a3fca0b17325b",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-ip-run-1-t3.json",
+      "sha256": "96149a37dcc82a15eaca0ead8a6821b080aa406b76dfa840a5e92a9e5c157d8b",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-name-run-1-t1.json",
+      "sha256": "6524e61aa67c39b20b2001092941d916c50478fa8e0ed657e63658c5e6d55103",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-name-run-1-t2.json",
+      "sha256": "33f1fd862a8f66911a664629a974582c5601bc7351922106c9d5596c0ae6a0c8",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-headed-probe-tcp-name-run-1-t3.json",
+      "sha256": "c5a216e286e8c6c151a921240209ec509cf8eda29fd38fcd5421c6c93385d4b6",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-quic-name-run-1-q0.json",
+      "sha256": "0e0d41cdf79be6a170c441315d4137e132d60b87581a7d0819969ed1d4def559",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-ip-run-1-t1.json",
+      "sha256": "daf913a55ec30b17d47ad9ff2f89ac32175986b82f85e03e41dc3d26e46267ef",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-ip-run-1-t2.json",
+      "sha256": "648e974466c49fc111f2bf8b05f9857348567f99a6358af148ce1da9adf26d50",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-ip-run-1-t3.json",
+      "sha256": "e3f5820c75a47a1608026ecd91f6ad56ce41af64f4f7fb149201a00e963dc957",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-name-run-1-t1.json",
+      "sha256": "e341ac93fac24ca51b2e2cfff8d8e1b407e292c491922840fbe865487260ba62",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-name-run-1-t2.json",
+      "sha256": "220e3e43f7ce6f22e5060b86903b54b5d5886b91f16b8dcf65f6aa8988ec0808",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-classical-diag-tcp-name-run-1-t3.json",
+      "sha256": "1e43b05b43f8f63679c376781d6cecdf42520f3cf35c6ff79a695e365b51680c",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-quic-name-run-1-q0.json",
+      "sha256": "cb55ee80bc44303e59c9de9d428042b613a6426f01320d3993fa79d6912c780b",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-ip-run-1-t1.json",
+      "sha256": "cde4506c6508f61ed43534190924650d6907de5f554ffc1ebb8c51483f0f3eb9",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-ip-run-1-t2.json",
+      "sha256": "8da05456a80bc8e78059e49b6bd0c9ea0e7e3ee2fd476f9b4416ddce7f4ce517",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-ip-run-1-t3.json",
+      "sha256": "09d49ab3d47facc85f419ec64bd595b7f0fda6745d21ac1dd7731a0c5489bbd2",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-name-run-1-t1.json",
+      "sha256": "1f39464b3cacdab1158d450dce25912c5a6b157b9a4a1502a946e78840c1ea61",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-name-run-1-t2.json",
+      "sha256": "14eda509bb1031c06d53764cd4065e8f4ad3febe07b905afef7ab9d41c420aac",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-140.0.4-macos-stable-tcp-name-run-1-t3.json",
+      "sha256": "d2c621eafda7e2ab26b970f65c9b1ac8c15f96b2d40899b036c945f2fc010961",
+      "surfaces": ["tcp"]
+    }
+  ],
+  "environment": "macOS-26.3.1-arm64-arm-64bit-Mach-O arm64",
+  "mode": "headless",
+  "tcp": {
+    "extension_orders": [
+      [23, 65281, 10, 11, 35, 16, 5, 34, 18, 51, 43, 13, 45, 28, 27, 65037],
+      [0, 23, 65281, 10, 11, 35, 16, 5, 34, 18, 51, 43, 13, 45, 28, 27, 65037]
+    ],
+    "key_share_lengths": [
+      [4588, 1216],
+      [29, 32],
+      [23, 65]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": [
+        [1, 3, 32, 239],
+        [1, 1, 32, 239]
+      ]
+    },
+    "ech_extension_lengths": [281],
+    "ech_kdf_aead": [
+      [1, 3],
+      [1, 1]
+    ],
+    "record_size_limit": {
+      "status": "observed",
+      "value": 16385
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": [1027, 1283, 1539, 515]
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "observed",
+      "value": true
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [28, 16, 43, 0, 10, 45, 23, 5, 65281, 13, 51, 34, 57, 65037],
+          [51, 28, 34, 43, 65281, 10, 16, 45, 0, 23, 5, 13, 57, 65037],
+          [13, 0, 28, 43, 10, 23, 5, 45, 51, 34, 16, 65281, 57, 65037],
+          [23, 13, 65281, 51, 10, 45, 0, 5, 34, 28, 16, 43, 57, 65037]
+        ],
+        "key_share_lengths": [
+          [4588, 1216],
+          [29, 32],
+          [23, 65]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": [
+            [1, 1, 32, 207],
+            [1, 3, 32, 207]
+          ]
+        },
+        "ech_extension_lengths": [249],
+        "ech_kdf_aead": [
+          [1, 1],
+          [1, 3]
+        ],
+        "record_size_limit": {
+          "status": "observed",
+          "value": 16385
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": [1027, 1283, 1539, 515]
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "observed",
+          "value": true
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [1, 4, 5, 6, 7, 8, 9, 11, 14, 15, 17, 4278378010, 32]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": []
+      },
+      "version_information": [
+        [1, 168430090, 1]
+      ],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1252,
+            "dcid_length": 8,
+            "scid_length": 3,
+            "packet_number": 0,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 1462,
+                "length": 390
+              },
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 536
+              }
+            ],
+            "trailing_zero_bytes": 279
+          },
+          {
+            "datagram": 1,
+            "datagram_size": 1252,
+            "dcid_length": 8,
+            "scid_length": 3,
+            "packet_number": 1,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 536,
+                "length": 926
+              }
+            ],
+            "trailing_zero_bytes": 283
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": []
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

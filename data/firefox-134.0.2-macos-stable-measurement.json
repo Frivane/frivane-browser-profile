@@ -1,0 +1,194 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-public-chain-quic-name-run-1-q0.json",
+      "sha256": "9cf222fb9d48e29c56f2c0b2e08fd8ddda9cd196e787483f602437cad29aa017",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-public-chain-tcp-ip-run-1-t1.json",
+      "sha256": "0cbd1d91ea7c5b51b0315ea4471ef86457a086ad11afb04eebe6482530896593",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-public-chain-tcp-ip-run-1-h1.json",
+      "sha256": "72b81cc3af353396c42e9a0f0fd61d5205ea0987a77b9a134c0f463ab8641a1a",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-public-chain-tcp-name-run-1-t1.json",
+      "sha256": "a76be5219aef4ed368e807e54f265f780ccc31ed3eaa78c675906340934bf583",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-public-chain-tcp-name-run-1-h1.json",
+      "sha256": "3ac65578ee5481305114825af2319cb0e5f58b9e29fa301cb78c37f9f59e6744",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-quic-name-run-1-q0.json",
+      "sha256": "55c565199e72b8f9ed1a92ff3d40556e4a93b29891ca41f29d299d6c69010843",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-ip-run-1-t1.json",
+      "sha256": "234bca4a71f45ee314afa983291718a6707edc02ed0bd2402ee35c20aaf28c2a",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-ip-run-1-t2.json",
+      "sha256": "a6e550748f8aa405aac1863f6f9542aa75539b1362b16ae0fa8bbeaa5192d859",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-ip-run-1-t3.json",
+      "sha256": "59fd97598ca30cd4057564dd9da36aa053fe6d3e5e0b01fbc1c4fc58fdf16dee",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-name-run-1-t1.json",
+      "sha256": "c2d9431392c76bbfb40140a1a28213bcd70dc0f564e91abb16ebf5eb9c01e478",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-name-run-1-t2.json",
+      "sha256": "b62e6d02cd196a6b15e01912967009ff42bf22fe195ec4b25ad8b460c82e6fb0",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-firefox-134.0.2-macos-stable-tcp-name-run-1-t3.json",
+      "sha256": "0f403211fbd021559d997f781958a37894cbb04adab85369fff3ffabfd79deb4",
+      "surfaces": ["tcp"]
+    }
+  ],
+  "environment": "macOS-26.3.1-arm64-arm-64bit-Mach-O arm64",
+  "mode": "headless",
+  "tcp": {
+    "extension_orders": [
+      [23, 65281, 10, 11, 35, 16, 5, 34, 51, 43, 13, 45, 28, 27, 65037],
+      [0, 23, 65281, 10, 11, 35, 16, 5, 34, 51, 43, 13, 45, 28, 27, 65037]
+    ],
+    "key_share_lengths": [
+      [4588, 1216],
+      [29, 32],
+      [23, 65]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": [
+        [1, 1, 32, 239],
+        [1, 3, 32, 239]
+      ]
+    },
+    "ech_extension_lengths": [281],
+    "ech_kdf_aead": [
+      [1, 1],
+      [1, 3]
+    ],
+    "record_size_limit": {
+      "status": "observed",
+      "value": 16385
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": [1027, 1283, 1539, 515]
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "observed",
+      "value": true
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [0, 23, 65281, 10, 16, 5, 34, 51, 43, 13, 45, 28, 57, 65037]
+        ],
+        "key_share_lengths": [
+          [29, 32],
+          [23, 65]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": [
+            [1, 1, 32, 207]
+          ]
+        },
+        "ech_extension_lengths": [249],
+        "ech_kdf_aead": [
+          [1, 1]
+        ],
+        "record_size_limit": {
+          "status": "observed",
+          "value": 16385
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": [1027, 1283, 1539, 515]
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "not_captured",
+          "value": "No hybrid/X25519 pair in the captured offer"
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [1, 14, 32, 15, 4278378010, 11, 4, 6, 7, 8, 5, 17, 9],
+        [11, 1, 4, 32, 6, 7, 5, 4278378010, 14, 9, 17, 8, 15]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": []
+      },
+      "version_information": [
+        [1, 168430090, 1]
+      ],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1252,
+            "dcid_length": 8,
+            "scid_length": 3,
+            "packet_number": 0,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 630
+              }
+            ],
+            "trailing_zero_bytes": 580
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": []
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

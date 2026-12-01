@@ -1,0 +1,257 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-quic-name-run-1-q0.json",
+      "sha256": "3cc21e884e808bab058a9cd5bec78224f3c508cef75255408f76a5efd2e6b8e6",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-quic-name-run-1-q1.json",
+      "sha256": "80cd83b5b20cc1dc57dec8677e28bb720f4e14cc3dda742c7b1883da500c4568",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-ip-run-1-t1.json",
+      "sha256": "dc7aedf831dbb548b08031d061a729988f960a5a13f239c90db57d1a228151ca",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-ip-run-1-t2.json",
+      "sha256": "58e5f7aec33992c2c52bd830dce7230dae92b55d4aec77b8bf0876e0b6fb712b",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-ip-run-1-h2.json",
+      "sha256": "5b509379871c9a88cc287fd736b39c9287a743d77b85fd8d4cd58d031c0a1c0f",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-name-run-1-t1.json",
+      "sha256": "82a4ab6ed8d5b5bd42c6e6f298aeaa2996eea0e845b116e6829e9a51169a44df",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-name-run-1-t2.json",
+      "sha256": "0b3228df7fd0fd42b2dec4694b24a5f0aadf9f1828a7aba65b167f6f7ce15c53",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-112.0.5197.53-macos-stable-child-cleanup-retry-tcp-name-run-1-h2.json",
+      "sha256": "96cca52e0fcf71ffc19783e9509dbad6f92697cc086e651d17c634018eb2adca",
+      "surfaces": ["http2"]
+    }
+  ],
+  "environment": "macOS-26.3.1-arm64-arm-64bit-Mach-O arm64",
+  "mode": "headed",
+  "tcp": {
+    "extension_orders": [
+      [2570, 35, 18, 13, 51, 5, 17513, 27, 65281, 43, 11, 23, 16, 10, 45, 65037, 2570],
+      [2570, 35, 5, 65281, 17513, 65037, 23, 13, 11, 16, 43, 27, 51, 18, 10, 45, 2570],
+      [2570, 23, 17513, 10, 27, 35, 51, 0, 5, 43, 45, 65281, 11, 16, 18, 13, 65037, 2570],
+      [2570, 10, 11, 27, 13, 0, 23, 51, 17513, 65037, 16, 5, 65281, 18, 35, 43, 45, 2570]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [25497, 1216],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": [
+        [1, 1, 32, 176],
+        [1, 1, 32, 240]
+      ]
+    },
+    "ech_extension_lengths": [218, 282],
+    "ech_kdf_aead": [
+      [1, 1]
+    ],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "not_captured",
+      "value": "Legacy draft hybrid layout is not interpreted; raw shares and lengths retained"
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [57, 65037, 10, 13, 17513, 0, 45, 43, 27, 16, 51],
+          [45, 16, 27, 65037, 17513, 51, 10, 0, 43, 13, 57]
+        ],
+        "key_share_lengths": [
+          [25497, 1216],
+          [29, 32]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": [
+            [1, 1, 32, 176],
+            [1, 1, 32, 240]
+          ]
+        },
+        "ech_extension_lengths": [218, 282],
+        "ech_kdf_aead": [
+          [1, 1]
+        ],
+        "record_size_limit": {
+          "status": "observed",
+          "value": null
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": []
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "not_captured",
+          "value": "Legacy draft hybrid layout is not interpreted; raw shares and lengths retained"
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [32, 971779905550097571, 5, 1, 6, 4, 9, 3, 16741339, 15, 7, 18258, 8],
+        [18258, 1, 32, 3, 988071747741510926, 4, 9, 6, 16741339, 5, 8, 15, 7]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": [
+          [971779905550097571, 13],
+          [988071747741510926, 1]
+        ]
+      },
+      "version_information": [],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1250,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 1,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 1211
+              }
+            ],
+            "trailing_zero_bytes": 0
+          },
+          {
+            "datagram": 1,
+            "datagram_size": 1250,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 2,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 1211,
+                "length": 455
+              },
+              {
+                "kind": "padding",
+                "length": 2
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 643
+              },
+              {
+                "kind": "crypto",
+                "offset": 1666,
+                "length": 80
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 18
+              }
+            ],
+            "trailing_zero_bytes": 0
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": [
+      {
+        "name": "sec-ch-ua",
+        "value": {
+          "status": "observed",
+          "value": "\"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"126\", \"Opera\";v=\"112\""
+        }
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": {
+          "status": "observed",
+          "value": "?0"
+        }
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": {
+          "status": "observed",
+          "value": "\"macOS\""
+        }
+      }
+    ]
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

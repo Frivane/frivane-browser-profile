@@ -1,0 +1,20 @@
+Project code is offered under MIT OR Apache-2.0;
+see LICENSE-MIT and LICENSE-APACHE copied from the project root.
+
+Protocol and algorithm attributions (no third-party implementation is vendored):
+TLS follows the IETF TLS specifications; GREASE uses RFC 8701.
+Browser observations describe Google Chrome, Mozilla Firefox, Apple Safari,
+Microsoft Edge and Opera transport behavior. No browser implementation is vendored.
+HTTP/2 preface and SETTINGS use the IETF HTTP/2 protocol.
+The included observations do not imply affiliation with any browser vendor.
+RFC 9000/9001 describe QUIC transport and Initial packet protection.
+The source comparison cites wreq/wreq-util, koon and impersonate-rs; their code
+and license text are not copied or incorporated into this crate.
+
+Dependency attribution entries copied from the repository THIRD-PARTY-NOTICES:
+ring | 0.17.14 | registry+https://github.com/rust-lang/crates.io-index | Apache-2.0 AND ISC
+serde | 1.0.228 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+serde_json | 1.0.149 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+sha2 | 0.10.9 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+sha2 | 0.11.1 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+toml | 0.8.23 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0

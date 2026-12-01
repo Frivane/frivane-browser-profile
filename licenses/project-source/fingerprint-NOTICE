@@ -1,0 +1,21 @@
+This crate originated in AEGIS. Project code is offered under MIT OR Apache-2.0;
+see LICENSE-MIT and LICENSE-APACHE copied from the project root.
+
+Protocol and algorithm attributions (no third-party implementation is vendored):
+TLS follows the IETF TLS specifications; GREASE uses RFC 8701.
+JA3/JA3S naming and the fingerprint idea originate with Salesforce JA3.
+JA4 naming and the TLS client fingerprint layout originate with FoxIO JA4.
+The included Rust code is the existing project implementation, not copied
+FoxIO implementation code. JA4H request field encoding is independently implemented from the published
+FoxIO JA4H layout; no FoxIO source code is included. HTTP/2 Akamai notation
+is independently encoded from ordered protocol components.
+
+Dependency attribution entries copied from the repository THIRD-PARTY-NOTICES:
+hex | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+md5 | 0.7.0 | registry+https://github.com/rust-lang/crates.io-index | Apache-2.0/MIT
+md5 | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | Apache-2.0 OR MIT
+rand | 0.10.3 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+rand | 0.8.6 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+serde | 1.0.228 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+sha2 | 0.10.9 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0
+sha2 | 0.11.1 | registry+https://github.com/rust-lang/crates.io-index | MIT OR Apache-2.0

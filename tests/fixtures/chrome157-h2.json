@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "provenance": {
+    "browser": "chrome",
+    "version": "157.0.8103.38",
+    "os": "macos",
+    "captured_on": "2026-11-16",
+    "method": "decrypted TLS listener prefix; independent parsed first navigation headers",
+    "source": "Chrome for Testing survey TCP run 1; first navigation, not fetch POST",
+    "redactions": [
+      "HPACK HEADERS bytes excluded; pseudo-header values and endpoint addresses excluded",
+      "Sensitive ordinary header values replaced with example.invalid where present"
+    ]
+  },
+  "client_hello": null,
+  "http2_frames": "505249202a20485454502f322e300d0a0d0a534d0d0a0d0a00001804000000000000010001000000020000000000040060000000060004000000000408000000000000ef0001",
+  "quic_crypto": null,
+  "quic_transport_parameters": null,
+  "headers": {
+    "method": "GET",
+    "version": "2",
+    "pseudo": [
+      ":method",
+      ":authority",
+      ":scheme",
+      ":path"
+    ],
+    "ordinary": [
+      [
+        "sec-ch-ua",
+        "\"Chromium\";v=\"157\", \"Not-A.Brand\";v=\"99\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"macOS\""
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+      ],
+      [
+        "sec-fetch-site",
+        "none"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-user",
+        "?1"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  }
+}

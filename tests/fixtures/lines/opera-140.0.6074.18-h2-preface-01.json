@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "provenance": {
+    "browser": "opera",
+    "version": "140.0.6074.18",
+    "os": "macos",
+    "captured_on": "2026-11-16",
+    "method": "independent measured line wire import",
+    "source": "line:c54d77347924e215f8cb7fa39e88c3edcbaa7c37:browser-family-chromium/fixtures/opera-140.0.6074.18-h2-preface.hex:sample-1",
+    "redactions": [
+      "SNI replaced with same-length reserved .invalid name",
+      "H2 authority/path/origin/referer excluded or replaced; HPACK re-encoded only after independent decode",
+      "Capture addresses and key logs excluded; Initial public protection recomputed after SNI redaction"
+    ]
+  },
+  "client_hello": null,
+  "http2_frames": "505249202a20485454502f322e300d0a0d0a534d0d0a0d0a00001804000000000000010001000000020000000000040060000000060004000000000408000000000000ef0001",
+  "quic_crypto": null,
+  "quic_transport_parameters": null,
+  "headers": null
+}

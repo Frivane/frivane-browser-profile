@@ -1,0 +1,385 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-quic-name-run-1-q0.json",
+      "sha256": "278f1185250f46e8600276e6aa9fdda96c1bee1d69f98651ed92b5f744e66d44",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-quic-name-run-1-q1.json",
+      "sha256": "d08fcd936fced92060b6dd2921546ae75bd12ec4928e0f32cd9a3d68be626173",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-ip-run-1-t1.json",
+      "sha256": "696b54caa25469c85de22cf1488b6d2b557d1fa644d0a959ef91e630e62bfff2",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-ip-run-1-t2.json",
+      "sha256": "ab7122ac9d3034da88cb15f70213e6a544774b93d61df18328e08ea82aeeb012",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-ip-run-1-t3.json",
+      "sha256": "4816578d595589ea7badd1f2a229207ae362ca4ecc6b54a57aeb9fe75126d216",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-ip-run-1-t4.json",
+      "sha256": "af730274360b4da7adb1d44af413f227f78ffd5532c389e8fe7a1d0d46f965ce",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-ip-run-1-h4.json",
+      "sha256": "b6baf496e83dbe4f8245285de33c80fa9f978d702ba64bc3b879ba1b5325d40e",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-name-run-1-t1.json",
+      "sha256": "893da426111e3f1ff8584fa66ee648ef87f3c93472b8147cd80ec7cd9a6cfcfe",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-name-run-1-t2.json",
+      "sha256": "3e865121df52ff6bc81ede81b253b9a48f047acf38ec6e0e9c8753c8e5988825",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-name-run-1-t3.json",
+      "sha256": "e668b830f44df4c8dfc56af7d394144e053b943099762c8d0d2dacf5063cada7",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-name-run-1-t4.json",
+      "sha256": "5a09a6d34410c5ea0c2a6bc3e4ea7b2bfdea208fd30f185d7ab2d986e5217de5",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-124.0.5705.65-linux-stable-official-format-a-tcp-name-run-1-h4.json",
+      "sha256": "5365f5d3704d2a9cddb73ef866f2fd033d3a491afedf61e36255b4bb33b494ac",
+      "surfaces": ["http2"]
+    }
+  ],
+  "environment": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39 x86_64",
+  "mode": "xvfb",
+  "tcp": {
+    "extension_orders": [
+      [2570, 13, 65281, 27, 51, 65037, 11, 43, 5, 35, 17613, 23, 45, 16, 18, 10, 2570],
+      [2570, 16, 45, 65037, 10, 11, 27, 35, 18, 5, 17613, 43, 13, 23, 65281, 51, 2570],
+      [2570, 51, 10, 13, 65281, 45, 5, 65037, 35, 43, 16, 11, 27, 18, 23, 17613, 2570],
+      [2570, 51, 5, 23, 11, 13, 45, 17613, 43, 16, 65037, 18, 35, 10, 27, 65281, 2570],
+      [2570, 65281, 27, 16, 51, 43, 35, 23, 0, 5, 10, 65037, 13, 45, 17613, 11, 18, 2570],
+      [2570, 13, 43, 0, 65281, 10, 18, 16, 65037, 35, 23, 17613, 45, 11, 27, 5, 51, 2570],
+      [2570, 17613, 11, 51, 43, 35, 23, 10, 45, 16, 65037, 13, 0, 18, 65281, 27, 5, 2570],
+      [2570, 27, 35, 65037, 5, 17613, 13, 11, 43, 10, 0, 23, 45, 18, 51, 65281, 16, 2570]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [4588, 1216],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": [
+        [1, 1, 32, 144],
+        [1, 1, 32, 240],
+        [1, 1, 32, 208],
+        [1, 1, 32, 176]
+      ]
+    },
+    "ech_extension_lengths": [186, 282, 250, 218],
+    "ech_kdf_aead": [
+      [1, 1]
+    ],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "observed",
+      "value": false
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [45, 16, 51, 43, 0, 57, 65037, 10, 17613, 27, 13],
+          [51, 0, 17613, 43, 27, 57, 16, 10, 65037, 13, 45]
+        ],
+        "key_share_lengths": [
+          [4588, 1216],
+          [29, 32]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": [
+            [1, 1, 32, 240],
+            [1, 1, 32, 208]
+          ]
+        },
+        "ech_extension_lengths": [282, 250],
+        "ech_kdf_aead": [
+          [1, 1]
+        ],
+        "record_size_limit": {
+          "status": "observed",
+          "value": null
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": []
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "observed",
+          "value": false
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [15, 32, 17, 7, 9, 1, 8, 18258, 4, 1029140705483417123, 3, 5, 6],
+        [1, 8, 3, 17, 9, 18258, 5, 1922970985847940809, 7, 15, 32, 4, 6]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": [
+          [1029140705483417123, 9],
+          [1922970985847940809, 15]
+        ]
+      },
+      "version_information": [
+        [1, 168430090, 1],
+        [1, 1, 168430090]
+      ],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1250,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 1,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 4
+              },
+              {
+                "kind": "crypto",
+                "offset": 966,
+                "length": 100
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "crypto",
+                "offset": 60,
+                "length": 2
+              },
+              {
+                "kind": "padding",
+                "length": 14
+              },
+              {
+                "kind": "crypto",
+                "offset": 1066,
+                "length": 439
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "crypto",
+                "offset": 58,
+                "length": 2
+              },
+              {
+                "kind": "padding",
+                "length": 204
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 13
+              },
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 58
+              },
+              {
+                "kind": "crypto",
+                "offset": 1505,
+                "length": 298
+              },
+              {
+                "kind": "padding",
+                "length": 46
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 2
+              }
+            ],
+            "trailing_zero_bytes": 0
+          },
+          {
+            "datagram": 1,
+            "datagram_size": 1250,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 2,
+            "packet_number_length": 2,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 3
+              },
+              {
+                "kind": "crypto",
+                "offset": 62,
+                "length": 66
+              },
+              {
+                "kind": "crypto",
+                "offset": 128,
+                "length": 29
+              },
+              {
+                "kind": "crypto",
+                "offset": 157,
+                "length": 8
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 1
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "padding",
+                "length": 19
+              },
+              {
+                "kind": "ping"
+              },
+              {
+                "kind": "crypto",
+                "offset": 165,
+                "length": 801
+              },
+              {
+                "kind": "padding",
+                "length": 260
+              }
+            ],
+            "trailing_zero_bytes": 0
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": [
+      {
+        "name": "sec-ch-ua",
+        "value": {
+          "status": "observed",
+          "value": "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Opera\";v=\"124\""
+        }
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": {
+          "status": "observed",
+          "value": "?0"
+        }
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": {
+          "status": "observed",
+          "value": "\"Linux\""
+        }
+      }
+    ]
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

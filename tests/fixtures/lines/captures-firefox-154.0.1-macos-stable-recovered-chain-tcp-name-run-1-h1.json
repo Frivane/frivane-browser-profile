@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "provenance": {
+    "browser": "firefox",
+    "version": "154.0.1",
+    "os": "macos",
+    "captured_on": "2026-11-29",
+    "method": "loopback listener",
+    "source": "Official exact-build campaign; receipt-bound raw bytes",
+    "redactions": []
+  },
+  "client_hello": null,
+  "http2_frames": "505249202a20485454502f322e300d0a0d0a534d0d0a0d0a00001804000000000000010001000000020000000000040002000000050000400000000408000000000000bf00010000000401000000000000080700000000000000000000000000",
+  "quic_crypto": null,
+  "quic_transport_parameters": null,
+  "headers": null
+}

@@ -1,0 +1,310 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-t1.json",
+      "sha256": "0a660902606235aefd549ec38c209b96e55e9b6cf8e655787f263d2d1d5267f8",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-h1.json",
+      "sha256": "c10fb3c5b394f2a8446d20917c26da6b5e04f47a3c210062229b6f388c79fdd9",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-t2.json",
+      "sha256": "b25fb4c760da5985e661b3747ebe6424ce5434fe46019620f59a35d50c30041e",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-h2.json",
+      "sha256": "a390b8cdd3741eb6b3462b36eb48338044899e1acb9def640a75e02bb8a43d32",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-t3.json",
+      "sha256": "c961584c5a8f5d9367bf58fdcd74bed010fa9f8d512a681ee889f9cdf113e620",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-h3.json",
+      "sha256": "0d91adaf0ba1e6c9a7f3f5374495a998cf7fbab614bf446aab1c012430ba472b",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-t4.json",
+      "sha256": "6a3b5bebcd6ab551943aa38bdf238c03fe4fc518af11ce6dd7da21601da0e20b",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-t5.json",
+      "sha256": "31d1ba8e08db161a92006d473531d80d733b384b406d2b60f5e499f5dc491cb6",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-q0.json",
+      "sha256": "13ac70779bb3f5d000dc314c9d8c7f4d290e06b172d5731a262b7ed4539d8284",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-with-ip-tcp-name-run-1-q1.json",
+      "sha256": "9d92df013287609ebc55b0d81080412cc411312befca3b6fa9aa33c3681ed9e7",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-t1.json",
+      "sha256": "85f8843c5170dcf4002df5ccc28029ea6bab7e69b1b5598149c18dfe9f1c2ee3",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-h1.json",
+      "sha256": "c10fb3c5b394f2a8446d20917c26da6b5e04f47a3c210062229b6f388c79fdd9",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-t2.json",
+      "sha256": "8d50d24c46c5582d8f74207d1ac5728d2850d329830f8d911c2956516a7a133c",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-h2.json",
+      "sha256": "a390b8cdd3741eb6b3462b36eb48338044899e1acb9def640a75e02bb8a43d32",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-t3.json",
+      "sha256": "c74523487c671554cfceddc63d20f1fac00d7d82a0baf4b1b81f86dcbb338405",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-h3.json",
+      "sha256": "0d91adaf0ba1e6c9a7f3f5374495a998cf7fbab614bf446aab1c012430ba472b",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-q0.json",
+      "sha256": "af238913bf59a1e6f5e0adc910e994cb35d5314f54ce26251732d980557e9df7",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-safari-26.3.1-macos-stable-campaign-tcp-name-run-1-q1.json",
+      "sha256": "b67d0802943a6edb2cef45960842f85111ba18f598cd06f4bdfe436f6a38c8c7",
+      "surfaces": ["quic"]
+    },
+    {
+      "file": "line/fixtures/safari-26.3.1-tcp-clienthellos-sni.hex",
+      "sha256": "66958020ebad99f3674aa0c09b0af59f1a091041ffc81b41efd9eb68de43ddc8",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "line/fixtures/safari-26.3.1-tcp-clienthellos-ip.hex",
+      "sha256": "74ecc23ca249de57818fbbac7896e4c62c9100e9482e637ccbb225b217c0170b",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-ip-01.json",
+      "sha256": "f6571e44521e56e324948573260d45572624aa33c220b5d345019e67b0b61139",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-ip-02.json",
+      "sha256": "2f3f68069497d55bf45ccd3d407dcc1d0aae01c52efc665b4cdf1765716a367f",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-01.json",
+      "sha256": "36c272c2ac342acf96e491a074956ea7e5244dfc920aab21e28062c9079e3eb2",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-02.json",
+      "sha256": "a0bf1b3f4db04d083305803553d1fdb6b035e01390debf8c4ac99f162e85e87c",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-03.json",
+      "sha256": "05f40ae5bb06d6ce5389fe5ad686763e5427e5fdded9cdeb9e2d113526151310",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-04.json",
+      "sha256": "f662a41b41b62009372b97ff5f4eeff5757d2ca0633b0fd68d39f94684366780",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-05.json",
+      "sha256": "96da7be9fbbc2c58591912c699f3a3e4100fe2b3bfc951542f489f38bf855bf3",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-06.json",
+      "sha256": "1ed21e1d65d6f657cc8320f27c88534aa059aabf35914b03bac737b3bfd1e38d",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-07.json",
+      "sha256": "df671c1200d802d8047be762bdb311334c398e7c81e8a07e8bd2e16bae186601",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-08.json",
+      "sha256": "4d72acc7edbb532b4023079f643d5187805d655319977e34bc460c6a03011a83",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-09.json",
+      "sha256": "73dd25dfd3a2dcd7cbd27d55bdfeedfafa6e1d05c300fe64d4c13d858b56a5ce",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/safari-26.3.1-tcp-clienthellos-sni-10.json",
+      "sha256": "ddd98a7736cb1f0049967bc6820c6091f8d1c4149434824dc3bf46f33e790562",
+      "surfaces": ["tcp"]
+    }
+  ],
+  "environment": "macOS 26.3.1 arm64 arm64",
+  "mode": "headed",
+  "tcp": {
+    "extension_orders": [
+      [2570, 23, 65281, 10, 11, 16, 5, 13, 18, 51, 45, 43, 27, 2570],
+      [2570, 0, 23, 65281, 10, 11, 16, 5, 13, 18, 51, 45, 43, 27, 2570]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [4588, 1216],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": []
+    },
+    "ech_extension_lengths": [],
+    "ech_kdf_aead": [],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "observed",
+      "value": false
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "observed",
+    "value": {
+      "tls": {
+        "extension_orders": [
+          [2570, 0, 10, 16, 5, 13, 18, 51, 45, 43, 57, 27, 2570]
+        ],
+        "key_share_lengths": [
+          [2570, 1],
+          [4588, 1216],
+          [29, 32]
+        ],
+        "ech_shapes": {
+          "status": "observed",
+          "value": []
+        },
+        "ech_extension_lengths": [],
+        "ech_kdf_aead": [],
+        "record_size_limit": {
+          "status": "observed",
+          "value": null
+        },
+        "delegated_credentials": {
+          "status": "observed",
+          "value": []
+        },
+        "x25519_shared_with_hybrid": {
+          "status": "observed",
+          "value": false
+        },
+        "scope": "Authenticated QUIC Initial CRYPTO prefix through a complete ClientHello; no inferred retry timing or resumption behavior"
+      },
+      "transport_orders": [
+        [14, 15, 4, 5, 6, 7, 9, 4278716424],
+        [5, 6, 7, 9, 14, 15, 4, 4278716424]
+      ],
+      "grease_parameters": {
+        "status": "observed",
+        "value": []
+      },
+      "version_information": [],
+      "first_flight": {
+        "status": "observed",
+        "value": [
+          {
+            "datagram": 0,
+            "datagram_size": 1200,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 0,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 0,
+                "length": 999
+              },
+              {
+                "kind": "padding",
+                "length": 162
+              }
+            ],
+            "trailing_zero_bytes": 0
+          },
+          {
+            "datagram": 1,
+            "datagram_size": 1200,
+            "dcid_length": 8,
+            "scid_length": 0,
+            "packet_number": 1,
+            "packet_number_length": 1,
+            "version": 1,
+            "token_length": 0,
+            "reserved_bits": 0,
+            "frames": [
+              {
+                "kind": "crypto",
+                "offset": 999,
+                "length": 498
+              },
+              {
+                "kind": "padding",
+                "length": 662
+              }
+            ],
+            "trailing_zero_bytes": 0
+          }
+        ]
+      },
+      "timing": {
+        "status": "not_captured",
+        "value": "Initial samples do not establish a retry timing distribution"
+      }
+    }
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": []
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No authenticated HTTP/3 SETTINGS measurement"
+  }
+}

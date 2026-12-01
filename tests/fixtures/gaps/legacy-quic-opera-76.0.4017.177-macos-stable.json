@@ -1,0 +1,104 @@
+{
+  "profile": "opera-76.0.4017.177-macos-stable",
+  "status": "tooling_gap",
+  "observed_version_labels": ["Q050"],
+  "scope": "Version label only. Legacy QUIC_CRYPTO is outside the authenticated TLS QUIC decoder. No absence or decoded fingerprint claim.",
+  "sources": [
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-01.bin",
+      "sha256": "0168a857adf1c12113448afec174c3c6a98b7b5adf8723998815a73ad86bc5a0",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-02.bin",
+      "sha256": "9333b1be0a39e3f495d43834fdf12859b2c20dca3afb40d52a183bbd340fcc7a",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-03.bin",
+      "sha256": "849a8c1c08a86132d84e73bfa4b65b4a62a5752b22354e3d38930d363c5861fd",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-04.bin",
+      "sha256": "dcf2e8dd8026a05d88529ca1d61a14b6c343751bf286bef415b48999ee79fec4",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-05.bin",
+      "sha256": "18f51cb10fe8f659149fb022fbce000ea9b71171ba12e7fa5cb70f19eb64ce37",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-06.bin",
+      "sha256": "325d7c3999eb9cfc383239b8244b3686e95d490bf52f6ad1eac46e9aca10907a",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-07.bin",
+      "sha256": "e1daf77f863c8854b8124f6c15ff756bca32f0190605ab4942fe450716278744",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-08.bin",
+      "sha256": "0ebf2f927380767064660f3a10b4a9d4e88c13f3e8b98bb6e6cc61d831575b1e",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-09.bin",
+      "sha256": "859df58ed1d59c90861dc786b5d4994bbc61e4e878475285e925d20b68006b0b",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-10.bin",
+      "sha256": "76396a5fc78dd84565bc9128c26e0df9af63d9488bccfd5e00a1576952c10e3f",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-11.bin",
+      "sha256": "f6071366a5d23f9ca720a26e67a33e4607413b419fca963e16af27abb7ae144b",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    },
+    {
+      "file": "raw/opera-76.0.4017.177-macos-stable/quic-name-run-1/udp-12.bin",
+      "sha256": "46995a557b97ee2f4cacf6d3309698cac1d9c7205b5fb1916d95ea45441ddfc0",
+      "version_label": "Q050",
+      "receipt": "raw/opera-76.0.4017.177-macos-stable/receipt.json",
+      "receipt_sha256": "52aa519456addbbad494021e4d2dc0898130df473cc83bfe3fea7b0cdfede13f",
+      "distribution_sha256": "27c4b490ba7116c728390df2b490a7835ac986593259a6d71d27e61a690f4176"
+    }
+  ]
+}

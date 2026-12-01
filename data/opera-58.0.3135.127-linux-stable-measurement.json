@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-ip-run-1-t1.json",
+      "sha256": "ffeca820bfd5e4824c616ea340eca3e2906ce20004448079a96eb1ec36d86984",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-ip-run-1-t2.json",
+      "sha256": "cea3c5b3b9e3c2f0e4ab8ede7dcc8528fddb47eb542f36a521cc12977a8d675d",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-ip-run-1-t3.json",
+      "sha256": "d0f7537b8e4660e7b45414c31427fe0aadc2bf39bf326608e004a0b4186682dd",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-ip-run-1-h3.json",
+      "sha256": "585f6283d039f97326c5ce32bdecc9ff6370061ec91a65ae39b2433f21aa0858",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-name-run-1-t1.json",
+      "sha256": "58347a3be1fc2942f0d846ddd38be78ac377ee99529aac8cf0887f10ea1ac9bf",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-name-run-1-h1.json",
+      "sha256": "cd363a4863e42f1e64ada3a2c096ded185311033a3a53330de522d69ed0fd069",
+      "surfaces": ["http2"]
+    },
+    {
+      "file": "verification/fixtures/lines/captures-opera-58.0.3135.127-linux-stable-short-tmp-tcp-name-run-1-t2.json",
+      "sha256": "a7cb4ad2a5b4efa0c1cc54e966f1a1c901b1cd30af59402f0d79fd8cc209ed38",
+      "surfaces": ["tcp"]
+    },
+    {
+      "file": "verification/fixtures/gaps/legacy-quic-opera-58.0.3135.127-linux-stable.json",
+      "sha256": "9ed917b0d7ccc8492ce93be1c80a4e1f3f481568d66b42a961fcadfea5b8d988",
+      "surfaces": ["quic"]
+    }
+  ],
+  "environment": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39 x86_64",
+  "mode": "xvfb",
+  "tcp": {
+    "extension_orders": [
+      [2570, 23, 65281, 10, 11, 35, 16, 5, 13, 18, 51, 45, 43, 27, 2570, 21],
+      [2570, 0, 23, 65281, 10, 11, 35, 16, 5, 13, 18, 51, 45, 43, 27, 2570, 21]
+    ],
+    "key_share_lengths": [
+      [2570, 1],
+      [29, 32]
+    ],
+    "ech_shapes": {
+      "status": "observed",
+      "value": []
+    },
+    "ech_extension_lengths": [],
+    "ech_kdf_aead": [],
+    "record_size_limit": {
+      "status": "observed",
+      "value": null
+    },
+    "delegated_credentials": {
+      "status": "observed",
+      "value": []
+    },
+    "x25519_shared_with_hybrid": {
+      "status": "not_captured",
+      "value": "No hybrid/X25519 pair in the captured offer"
+    },
+    "scope": "Fresh TCP SNI/IP offers; sample variation is not a probability law; resumption excluded"
+  },
+  "requests": {
+    "status": "not_captured",
+    "value": "Loaded from companion requests artifact"
+  },
+  "http2": {
+    "status": "observed",
+    "value": null
+  },
+  "quic": {
+    "status": "not_captured",
+    "value": "Measured legacy gQUIC Q043; authenticated TLS QUIC Initial is a decoder gap, not evidence of absent QUIC. Own receipt-hashed datagrams are bound in the legacy format artifact."
+  },
+  "client_hints": {
+    "status": "observed",
+    "value": []
+  },
+  "http3": {
+    "status": "not_captured",
+    "value": "No HTTP/3 SETTINGS capture; Initial packets do not establish HTTP/3 behavior"
+  }
+}

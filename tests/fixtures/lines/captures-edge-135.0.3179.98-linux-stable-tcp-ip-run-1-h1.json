@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "provenance": {
+    "browser": "edge",
+    "version": "135.0.3179.98",
+    "os": "linux",
+    "captured_on": "2026-11-28",
+    "method": "loopback listener",
+    "source": "Official exact-build campaign; receipt-bound raw bytes",
+    "redactions": []
+  },
+  "client_hello": null,
+  "http2_frames": "505249202a20485454502f322e300d0a0d0a534d0d0a0d0a00001804000000000000010001000000020000000000040060000000060004000000000408000000000000ef0001",
+  "quic_crypto": null,
+  "quic_transport_parameters": null,
+  "headers": null
+}
