@@ -10,6 +10,7 @@
 #![forbid(unsafe_code)]
 mod model;
 mod recipe;
+pub mod schema2;
 pub use model::*;
 use recipe::validate_transport_recipe;
 pub use recipe::QuicTransport;
