@@ -16,3 +16,6 @@ JA3/JA3S names and ideas originate with Salesforce JA3; JA4 and JA4H names
 and layouts originate with FoxIO. The original Rust implementation is independent;
 no FoxIO source implementation is included. Akamai H2 notation is independently
 encoded from ordered protocol components. Browser names do not imply affiliation.
+
+Version 0.2.0 adds offline family rules and TOML validation. Release data
+are restricted to the measured Chrome 157.0.8103.38 baseline.

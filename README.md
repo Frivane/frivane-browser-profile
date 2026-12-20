@@ -7,7 +7,7 @@ offline field verification. No network runtime or internal product dependency.
 ```rust
 use frivane_browser_profile::{Browser, Channel, Os, Registry};
 let profile = Registry::embedded()
-    .latest(Browser::Firefox, Os::Macos, Channel::Stable)?;
+    .latest(Browser::Chrome, Os::Macos, Channel::Stable)?;
 assert_eq!(profile.data().schema, 2);
 # Ok::<(), frivane_browser_profile::ProfileError>(())
 ```
@@ -18,14 +18,33 @@ identity, version delta and substitution limitation. It never crosses browser,
 OS or channel. Coverage is measured data or `NotCaptured`, never an inferred
 profile. Serde is always available; `serde` remains a compatibility flag.
 
-The embedded catalog has 435 exact build/platform identities. Historical process
-modes, architecture and command-line context are retained in measurements.
-Headless captures remain headless observations; UA strings do not qualify a
-headed browser. WKWebView, URLSession and simulator-only observations are not
-promoted to Safari browser profiles. Missing surfaces and decoder gaps remain
-explicit. Finite observed alternatives do not describe a probability law or
-promise future packet layouts. No adjacent-version or cross-platform projection
-is accepted as a new measurement.
+## Release scope
+
+**Breaking change in 0.2.0.** The embedded registry and the package contain
+only the measured stable Chrome 157.0.8103.38 baseline for macOS (headed) and
+Linux (Xvfb). The observations describe those modes and their recorded gaps.
+No other version is selected unless the caller constructs a separate registry.
+The historical data and references for 435 identities remain in the repository
+for regression tests. The other 433 identities are **non-release test data**.
+They cannot be selected through the embedded registry. Capturing a headless UA,
+WKWebView, URLSession or a simulator does not qualify a headed browser.
+Observed alternatives make no prediction about future packets.
+
+## Inspecting schema 2 TOML
+
+`schema2::parse_profile` reads up to 64 KiB of transport configuration.
+It checks unknown fields, canonical versions, dates, TLS code points and
+cross-field constraints. This format is separate from the measured JSON model.
+`ParsedProfile::validate_family` applies Chromium, Gecko or WebKit rules.
+`stock_violations` reports reference stack limitations independently.
+For Edge and Opera, use `matches_reference` with a trusted measurement to
+check all fields in addition to the Chromium shape. Only the order of gap
+names is ignored. The caller establishes the reference's provenance.
+
+A document's `qualified` flag is an untrusted claim. Parsing or matching
+cannot add a registry entry. The repository's Edge, Opera, Firefox and Safari
+TOML samples are **non-release validation fixtures**. No matching network
+backend, catalog signer or browser runtime is provided.
 
 ## Optional verification
 
@@ -34,7 +53,7 @@ typed claim conversion, reports and mutation-tested comparison. `capture` adds
 PCAP/PCAPNG import, authenticated key-log application decoding and the CLI:
 
 ```text
-cargo run --features capture --example verify -- typed reference.json firefox 160.0 macos stable --json
+cargo run --features capture --example verify -- typed reference.json chrome 157.0.8103.38 macos stable --json
 ```
 
 A missing reference/profile field is not a match. Complete-match requires every
