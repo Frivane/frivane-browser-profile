@@ -19,11 +19,6 @@ const CANDIDATES: &[(&str, Browser, Engine)] = &[
         Engine::Gecko,
     ),
     (
-        include_str!("firefox-153.7.0.toml"),
-        Browser::Firefox,
-        Engine::Gecko,
-    ),
-    (
         include_str!("safari-26.3.1.toml"),
         Browser::Safari,
         Engine::WebKit,
@@ -55,5 +50,15 @@ fn reject_inconsistent_family_fields_after_structural_validation() {
         let candidate = parse_profile(&toml::to_string(&doc).unwrap()).unwrap();
         assert!(candidate.validate_family().is_err());
         assert!(!candidate.matches_reference(&parse_profile(text).unwrap()));
+    }
+}
+
+#[test]
+fn deferred_esr_groups_stay_unsupported() {
+    let source = include_str!("firefox-153.7.0.toml");
+    for qualified in [false, true] {
+        let text = source.replace("qualified = false", &format!("qualified = {qualified}"));
+        let error = parse_profile(&text).unwrap_err();
+        assert!(error.to_string().contains("unknown group ffdhe2048"));
     }
 }
