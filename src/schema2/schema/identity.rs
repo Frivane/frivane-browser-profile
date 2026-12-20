@@ -13,12 +13,12 @@ pub struct IdentityProfile {
     pub user_agents: Vec<UserAgent>,
     /// `sec-ch-ua` in wire order; empty = header not sent (Firefox, Safari).
     pub brands: Vec<Brand>,
-    /// v1.1b: measured values; `None` = the carrier policy decides.
+    /// Measured header value, if available.
     pub accept_language: Option<String>,
     pub accept_encoding: Option<String>,
 }
 
-/// v1.1b: a user agent carries the window form it was measured in, so a
+/// A user agent carries the window form it was measured in, so a
 /// headless capture is never shown as the agent of a normal window.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 #[serde(deny_unknown_fields)]

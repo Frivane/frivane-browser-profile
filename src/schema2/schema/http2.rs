@@ -14,7 +14,7 @@ pub struct Http2Profile {
     /// Firefox: 12451840 right after each HEADERS.
     pub stream_window_increment: Option<u32>,
     pub pseudo_header_order: [PseudoHeader; 4],
-    /// v1.1: Chrome and Safari 1, Firefox 3.
+    /// Chrome and Safari 1, Firefox 3.
     pub first_stream_id: u32,
     /// Only measured kinds; Chrome 157 = [FetchPost].
     pub requests: Vec<RequestShape>,
@@ -29,7 +29,7 @@ pub enum PseudoHeader {
     Path,
 }
 
-/// The order the vendored h2 writes without a family option.
+/// Reference order used by the HTTP/2 stack diagnostics.
 pub const STOCK_PSEUDO_HEADER_ORDER: [PseudoHeader; 4] = [
     PseudoHeader::Method,
     PseudoHeader::Authority,
@@ -45,7 +45,7 @@ pub struct RequestShape {
     pub header_order: Vec<String>,
     /// None = no PRIORITY flag (Apple; CONNECT for everyone).
     pub priority: Option<HeadersPriority>,
-    /// v1.1b: measured Accept of this kind (Edge and Opera differ).
+    /// Measured Accept header for this request kind.
     pub accept: Option<String>,
 }
 

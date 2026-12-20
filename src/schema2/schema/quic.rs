@@ -55,7 +55,7 @@ pub struct QuicTransportPlan {
     /// Private or unparsed: Firefox 0x1d empty. TOML: `{ id, body = "hex" }`.
     #[serde(deserialize_with = "crate::schema2::parse::tp_entries")]
     pub extra: Vec<(u64, Vec<u8>)>,
-    /// v1.1: always last, in this order (Apple 0xff080808 = 07).
+    /// Always last, in this order (Apple 0xff080808 = 07).
     #[serde(deserialize_with = "crate::schema2::parse::tp_entries")]
     pub extra_tail: Vec<(u64, Vec<u8>)>,
     pub order: TpOrder,
@@ -92,14 +92,12 @@ pub enum TpOrder {
     Shuffle,
     /// Firefox.
     Fixed,
-    /// v1.1a (Apple): `ids` is the cycle order, `starts` the admitted start
+    /// For Apple, `ids` gives the cycle order and `starts` gives allowed start
     /// offsets (0, 4, 5 seen; the distribution is `not_captured`).
     RotateAmong { ids: Vec<u64>, starts: Vec<u8> },
 }
 
-/// First Initial layout. Chrome is fixed by the quinn patch constants
-/// (`chrome_initial.rs`: DCID 8, datagram 1250, PN 1, chaos); the plan must
-/// match them while the patch is not parameterised.
+/// Layout of the first Initial packet.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct QuicInitialPlan {
@@ -118,7 +116,7 @@ pub struct QuicInitialPlan {
 pub enum CidLen {
     Fixed(u8),
     Range(u8, u8),
-    /// v1.1, neqo: `max(8, 5 + (v & (v >> 4)))`.
+    /// Neqo uses `max(8, 5 + (v & (v >> 4)))`.
     NeqoBiased {
         min: u8,
         max: u8,
@@ -130,7 +128,7 @@ pub enum CidLen {
 pub enum PacketNumberStart {
     Fixed(u64),
     Range(u64, u64),
-    /// v1.1, neqo: `1 + (r0 & 31) + 32 * max(0, r1 - 224)`.
+    /// Neqo uses `1 + (r0 & 31) + 32 * max(0, r1 - 224)`.
     NeqoRandomized {
         min: u64,
         max: u64,

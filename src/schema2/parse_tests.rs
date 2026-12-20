@@ -1,6 +1,5 @@
-//! Synthetic non-release test only. the shared schema 2 parser. The sample uses every enum form of the
-//! interface (unit string, one-key table, struct variant) so a change of the
-//! TOML layout shows up here before it reaches a family crate.
+//! This synthetic non-release document exercises each enum representation.
+//! It covers strings, single-key tables and struct variants.
 
 use crate::schema2::family::{ClientOs, Family, RequestKind};
 use crate::schema2::parse::{parse_profile, MAX_PROFILE_TEXT};

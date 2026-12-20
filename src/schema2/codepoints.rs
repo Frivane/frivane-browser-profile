@@ -42,9 +42,8 @@ pub fn cipher_id(name: &str) -> Result<u16, String> {
     })
 }
 
-/// Cipher names of the family profiles (v1.1a) beyond `cipher_id`. The three
-/// 3DES suites are only valid as `CipherSupport::AdvertiseOnly`; `cipher_id`,
-/// which the Chrome schema 1 parser uses, keeps refusing all five.
+/// Extra names recognized by the family parser. The three 3DES suites
+/// require `CipherSupport::AdvertiseOnly`.
 pub fn family_cipher_id(name: &str) -> Result<(u16, bool), String> {
     // (code point, advertise-only required)
     Ok(match name {

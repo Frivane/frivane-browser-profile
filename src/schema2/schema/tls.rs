@@ -13,15 +13,15 @@ pub struct TlsHello {
     pub groups: Vec<String>,
     /// Explicit; Chrome = [X25519MLKEM768, X25519]; Firefox has three.
     pub key_shares: Vec<String>,
-    /// v1.1b: `None` only while `not_captured` names
+    /// `None` only while `not_captured` names
     /// `x25519_shared_with_hybrid`; Chrome `Some(false)`, Firefox `Some(true)`.
     pub x25519_shared_with_hybrid: Option<bool>,
     /// AWS-LC verify list, no repeats.
     pub signature_algorithms: Vec<u16>,
-    /// v1.1: raw wire list when it differs (Safari repeats 0x0805); `None` =
+    /// Raw wire list when it differs (Safari repeats 0x0805); `None` =
     /// equal to `signature_algorithms`.
     pub signature_algorithms_wire: Option<Vec<u16>>,
-    /// v1.1 (ESR, not implemented before the ESR decision).
+    /// Groups announced without negotiation support.
     pub advertise_only_groups: Vec<String>,
     pub grease: GreasePlan,
     pub extension_order: ExtensionOrder,
@@ -91,7 +91,7 @@ pub enum ExtensionOrder {
     Permute,
     /// Explicit order (TCP Firefox); needs an AWS-LC patch.
     Fixed(Vec<ExtSlot>),
-    /// v1.1: permute the rest, keep this tail (QUIC Firefox 0x0039, 0xfe0d).
+    /// Permute the rest, keep this tail (QUIC Firefox 0x0039, 0xfe0d).
     PermuteWithFixedTail(Vec<u16>),
 }
 
@@ -110,7 +110,7 @@ pub enum EchGreasePlan {
     /// ChaCha20-Poly1305 (kdf_aead `00010001`/`00010003`); `payload` length
     /// 144/176/208/240. The ECH extension body is the payload plus 42 bytes
     /// (type, kdf_aead, config_id, the 32-byte enc and both lengths), so the
-    /// wire shows 186/218/250/282 (v1.1b answer to Edge and Opera).
+    /// wire shows 186/218/250/282.
     StackDefault,
     Explicit {
         aead: EchAead,
@@ -131,7 +131,7 @@ pub enum EchAead {
 pub enum EchLen {
     OneOf(Vec<u16>),
     Fixed(u16),
-    /// v1.1: NSS length depends on the name; `not_captured` until measured.
+    /// NSS length depends on the name; `not_captured` until measured.
     BySni {
         with_sni: u16,
         without_sni: u16,

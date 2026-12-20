@@ -3,7 +3,7 @@ use super::*;
 /// Starts of the cycle seen in the captures (index into the
 /// `rotate_among` list). How the stack picks among them is not captured
 /// (`quic_tp_rotation_distribution` in `not_captured`), so nothing else is
-/// allowed. The profile stores these starts in interface v1.1a.
+/// allowed. The profile records the starting positions.
 pub const OBSERVED_ROTATION_STARTS: [usize; 3] = [0, 4, 5];
 /// The private parameter Apple writes last.
 pub const APPLE_PRIVATE_TAIL: (u64, u8) = (0xff08_0808, 0x07);

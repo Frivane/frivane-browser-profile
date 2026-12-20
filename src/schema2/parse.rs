@@ -1,9 +1,6 @@
-//! Schema 2 parser shared by every family (step E2): TOML keys are the
-//! `BrowserProfile` field names, enums are snake_case strings or one-key
-//! tables, unknown keys are errors. This checks what is family-neutral (code
-//! points, version form, internal consistency); stack limits stay in
-//! `limits` and family rules in each family's `FamilyRules::validate`.
-//! Chrome 157 stays schema 1 and is parsed by `a separate legacy reader`.
+//! TOML parser for schema 2. Field names follow `BrowserProfile`.
+//! Enum values are snake_case strings or single-key tables. Unknown fields
+//! fail parsing. Family rules and stack diagnostics are separate checks.
 
 use serde::{Deserialize, Deserializer};
 
@@ -16,7 +13,7 @@ use crate::schema2::schema::{
     TpOrder,
 };
 
-/// Same bound as the Chrome schema 1 parser.
+/// Maximum TOML input size in bytes.
 pub const MAX_PROFILE_TEXT: usize = 64 * 1024;
 /// The AWS-LC family setters take 1..=32 entries.
 const MAX_LIST: usize = 32;

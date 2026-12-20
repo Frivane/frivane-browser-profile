@@ -1,5 +1,4 @@
-//! Browser families, client OS, request kinds and the per-family rules trait
-//! (interface v1, v1.1, v1.1a and v1.1b of the browsers line).
+//! Browser families, operating systems and request kinds for schema 2.
 
 use serde::Deserialize;
 
@@ -51,8 +50,7 @@ pub enum Transport {
     Quic,
 }
 
-/// Family admission on an OS. `Pending` is allowed but not qualified (as
-/// Chrome on Android today); `Refused` fails before any handshake.
+/// A pending OS may pass structural checks. This grants no qualification.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum OsAdmission {
     Pending,
@@ -66,7 +64,7 @@ pub enum RequestKind {
     Navigation,
     FetchPost,
     Connect,
-    /// v1.1b (Edge and Opera capture): GET, `sec-fetch-dest: image`.
+    /// Image GET observed with `sec-fetch-dest: image` in Edge and Opera.
     Image,
 }
 
