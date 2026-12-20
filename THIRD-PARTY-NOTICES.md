@@ -41,15 +41,14 @@ Original legal texts are copied byte-for-byte from official crates.io archives, 
 | rand 0.8.8 | MIT OR Apache-2.0 | [COPYRIGHT](licenses/rand-0.8.8/COPYRIGHT), [LICENSE-APACHE](licenses/rand-0.8.8/LICENSE-APACHE), [LICENSE-MIT](licenses/rand-0.8.8/LICENSE-MIT) |
 | rand_chacha 0.3.1 | MIT OR Apache-2.0 | [COPYRIGHT](licenses/rand_chacha-0.3.1/COPYRIGHT), [LICENSE-APACHE](licenses/rand_chacha-0.3.1/LICENSE-APACHE), [LICENSE-MIT](licenses/rand_chacha-0.3.1/LICENSE-MIT) |
 | rand_core 0.6.4 | MIT OR Apache-2.0 | [COPYRIGHT](licenses/rand_core-0.6.4/COPYRIGHT), [LICENSE-APACHE](licenses/rand_core-0.6.4/LICENSE-APACHE), [LICENSE-MIT](licenses/rand_core-0.6.4/LICENSE-MIT) |
-| serde 1.0.229 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde-1.0.229/LICENSE-APACHE), [LICENSE-MIT](licenses/serde-1.0.229/LICENSE-MIT) |
-| serde_core 1.0.229 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_core-1.0.229/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_core-1.0.229/LICENSE-MIT) |
-| serde_derive 1.0.229 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_derive-1.0.229/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_derive-1.0.229/LICENSE-MIT) |
+| serde 1.0.228 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde-1.0.228/LICENSE-APACHE), [LICENSE-MIT](licenses/serde-1.0.228/LICENSE-MIT) |
+| serde_core 1.0.228 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_core-1.0.228/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_core-1.0.228/LICENSE-MIT) |
+| serde_derive 1.0.228 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_derive-1.0.228/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_derive-1.0.228/LICENSE-MIT) |
 | serde_json 1.0.154 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_json-1.0.154/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_json-1.0.154/LICENSE-MIT) |
 | serde_spanned 0.6.9 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/serde_spanned-0.6.9/LICENSE-APACHE), [LICENSE-MIT](licenses/serde_spanned-0.6.9/LICENSE-MIT) |
 | sha2 0.10.9 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/sha2-0.10.9/LICENSE-APACHE), [LICENSE-MIT](licenses/sha2-0.10.9/LICENSE-MIT) |
 | subtle 2.6.1 | BSD-3-Clause | [LICENSE](licenses/subtle-2.6.1/LICENSE) |
 | syn 2.0.119 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/syn-2.0.119/LICENSE-APACHE), [LICENSE-MIT](licenses/syn-2.0.119/LICENSE-MIT) |
-| syn 3.0.10 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/syn-3.0.10/LICENSE-APACHE), [LICENSE-MIT](licenses/syn-3.0.10/LICENSE-MIT) |
 | toml 0.8.23 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/toml-0.8.23/LICENSE-APACHE), [LICENSE-MIT](licenses/toml-0.8.23/LICENSE-MIT) |
 | toml_datetime 0.6.11 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/toml_datetime-0.6.11/LICENSE-APACHE), [LICENSE-MIT](licenses/toml_datetime-0.6.11/LICENSE-MIT) |
 | toml_edit 0.22.27 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/toml_edit-0.22.27/LICENSE-APACHE), [LICENSE-MIT](licenses/toml_edit-0.22.27/LICENSE-MIT) |
