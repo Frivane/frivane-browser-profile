@@ -82,8 +82,6 @@ pub struct GreasePlan {
     pub quic_transport_param: bool,
 }
 
-
-
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum ExtensionOrder {
@@ -155,8 +153,6 @@ pub enum CertCompression {
     Brotli = 2,
     Zstd = 3,
 }
-
-
 
 /// TCP profile.
 #[derive(Clone, Debug, PartialEq, Eq, Deserialize)]

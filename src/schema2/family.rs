@@ -3,7 +3,6 @@
 
 use serde::Deserialize;
 
-
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Family {
@@ -45,8 +44,6 @@ pub enum ClientOs {
     Android,
     Ios,
 }
-
-
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 pub enum Transport {

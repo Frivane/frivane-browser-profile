@@ -29,8 +29,6 @@ pub enum PseudoHeader {
     Path,
 }
 
-
-
 /// The order the vendored h2 writes without a family option.
 pub const STOCK_PSEUDO_HEADER_ORDER: [PseudoHeader; 4] = [
     PseudoHeader::Method,

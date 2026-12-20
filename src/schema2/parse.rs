@@ -7,7 +7,9 @@
 
 use serde::{Deserialize, Deserializer};
 
-use crate::schema2::codepoints::{decode_hex, family_cipher_id, group_id, KNOWN_SIGNATURE_ALGORITHMS};
+use crate::schema2::codepoints::{
+    decode_hex, family_cipher_id, group_id, KNOWN_SIGNATURE_ALGORITHMS,
+};
 use crate::schema2::family::{Family, ProfileError};
 use crate::schema2::schema::{
     BrowserProfile, CipherSupport, EchGreasePlan, EchLen, ExtSlot, ExtensionOrder, TlsHello,

@@ -2,13 +2,13 @@
 //! interface (unit string, one-key table, struct variant) so a change of the
 //! TOML layout shows up here before it reaches a family crate.
 
+use crate::schema2::family::{ClientOs, Family, RequestKind};
 use crate::schema2::parse::{parse_profile, MAX_PROFILE_TEXT};
 use crate::schema2::schema::{
     CertCompression, CidLen, CipherSupport, CryptoLayout, EchAead, EchGreasePlan, EchLen,
     EngineVersionSource, ExtSlot, ExtensionOrder, MinAckDelay, PacketNumberStart, Param,
     PseudoHeader, TpOrder, UaForm, VersionSlot,
 };
-use crate::schema2::family::{ClientOs, Family, RequestKind};
 
 const SAMPLE: &str = r#"
 schema = 2

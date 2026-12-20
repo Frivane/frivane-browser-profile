@@ -92,9 +92,7 @@ fn validate_signatures(hello: &TlsHello) -> Result<(), ProfileError> {
 
 fn validate_ech(plan: &EchGreasePlan) -> Result<(), ProfileError> {
     let EchGreasePlan::Explicit { aead, payload_len } = plan else {
-        return Err(fail(
-            "ECH GREASE must be explicit (NSS random-bit AEAD)",
-        ));
+        return Err(fail("ECH GREASE must be explicit (NSS random-bit AEAD)"));
     };
     require(
         matches!(aead, EchAead::RandomPerConnection),
