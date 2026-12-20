@@ -1,6 +1,6 @@
 #![cfg(feature = "verify")]
 use frivane_browser_profile::verify::{adapter::typed, verify, Reference, Status};
-use frivane_browser_profile::{Browser, Channel, Os, ProfileId, Registry};
+use frivane_browser_profile::{Browser, Channel, Os, ProfileId};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::path::PathBuf;
@@ -59,7 +59,7 @@ fn all_measured_line_samples_report_every_field_and_each_claim_mutation() {
             Channel::Stable
         };
         let version = sample["version"].as_str().unwrap().parse().unwrap();
-        let p = Registry::embedded()
+        let p = super::observations()
             .get(ProfileId::new(
                 b,
                 version,
@@ -144,8 +144,8 @@ fn all_measured_line_samples_report_every_field_and_each_claim_mutation() {
     );
     let mut decoded_sources = std::collections::BTreeMap::new();
     // Include measured profiles with no reference for a surface, without manufacturing evidence.
-    for id in Registry::embedded().ids() {
-        let profile = Registry::embedded().get(id).unwrap();
+    for id in super::observations().ids() {
+        let profile = super::observations().get(id).unwrap();
         let identity = serde_json::to_value(id).unwrap();
         for field in &profile.measurements().unwrap().field_samples {
             assert!(
@@ -199,9 +199,9 @@ fn all_measured_line_samples_report_every_field_and_each_claim_mutation() {
                     measurement_gap: Some(
                         if surface == "http3"
                             || (surface == "http2"
-                                && Registry::embedded().get(id).unwrap().http2().is_none())
+                                && super::observations().get(id).unwrap().http2().is_none())
                             || (surface == "quic"
-                                && Registry::embedded().get(id).unwrap().quic().is_none())
+                                && super::observations().get(id).unwrap().quic().is_none())
                         {
                             "No measurement for this exact browser/version/OS/channel"
                         } else {

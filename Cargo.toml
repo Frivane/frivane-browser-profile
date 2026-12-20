@@ -10,7 +10,7 @@ documentation = "https://docs.rs/frivane-browser-profile"
 readme = "README.md"
 keywords = ["browser", "tls", "quic", "http2", "profile"]
 categories = ["network-programming", "config"]
-include = ["src/**", "data/**", "fixtures/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE-*", "NOTICE", "THIRD-PARTY-NOTICES.md", "licenses/**", "Cargo.toml", "Cargo.lock"]
+include = ["src/**", "data/chrome-157.0.8103.38-linux-stable-fields.json", "data/chrome-157.0.8103.38-linux-stable-measurement.json", "data/chrome-157.0.8103.38-linux-stable-requests.json", "data/chrome-157.0.8103.38-linux-stable.json", "data/chrome-157.0.8103.38-macos-stable-fields.json", "data/chrome-157.0.8103.38-macos-stable-measurement.json", "data/chrome-157.0.8103.38-macos-stable-requests.json", "data/chrome-157.0.8103.38-macos-stable.json", "fixtures/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE-*", "NOTICE", "THIRD-PARTY-NOTICES.md", "licenses/**", "Cargo.toml", "Cargo.lock"]
 
 [features]
 default = []

@@ -24,7 +24,4 @@ pub use wire::*;
 mod tests;
 
 #[cfg(test)]
-mod tests_measured;
-
-#[cfg(test)]
 mod tests_request_samples;

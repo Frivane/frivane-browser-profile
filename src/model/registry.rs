@@ -71,7 +71,8 @@ impl Registry {
         Ok(Self { entries })
     }
 
-    /// Bundled schema-v2 measurements; missing OS/channel tuples are in coverage().
+    /// Only the measured Chrome 157.0.8103.38 baseline on Linux and macOS.
+    /// Historical test observations never enter exact or nearest selection.
     pub fn embedded() -> &'static Self {
         static REGISTRY: OnceLock<Registry> = OnceLock::new();
         REGISTRY.get_or_init(|| {

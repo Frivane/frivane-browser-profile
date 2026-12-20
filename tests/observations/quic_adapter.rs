@@ -53,7 +53,7 @@ fn data_conversion_preserves_measured_limits_and_discloses_policy() {
     changed = choices();
     changed.initial_destination_connection_id_length = 0;
     assert!(to_recipe(profile, &changed).is_err());
-    let firefox = Registry::embedded()
+    let firefox = super::observations()
         .latest(Browser::Firefox, Os::Macos, Channel::Stable)
         .unwrap();
     assert!(to_recipe(firefox, &choices()).is_err());

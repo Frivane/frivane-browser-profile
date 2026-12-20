@@ -2,7 +2,7 @@
 //!
 //! ```
 //! use frivane_browser_profile::{Registry, Browser, Os, Channel};
-//! let p = Registry::embedded().latest(Browser::Firefox, Os::Macos, Channel::Stable)?;
+//! let p = Registry::embedded().latest(Browser::Chrome, Os::Macos, Channel::Stable)?;
 //! assert_eq!(p.data().schema, 2);
 //! # Ok::<(), frivane_browser_profile::ProfileError>(())
 //! ```

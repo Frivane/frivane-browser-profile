@@ -1,7 +1,7 @@
 use super::*;
 
 fn measured(browser: Browser, version: &str, os: Os, channel: Channel) -> &'static Profile {
-    Registry::embedded()
+    super::observations()
         .get(ProfileId::new(
             browser,
             version.parse().unwrap(),
@@ -13,7 +13,7 @@ fn measured(browser: Browser, version: &str, os: Os, channel: Channel) -> &'stat
 
 #[test]
 fn measured_catalog_is_exact_and_exposes_all_missing_tuples() {
-    let registry = Registry::embedded();
+    let registry = super::observations();
     assert_eq!(
         registry.ids().count(),
         serde_json::from_str::<Vec<String>>(include_str!("../../data/index.json"))
@@ -275,8 +275,8 @@ fn draft_and_standard_quic_transport_extensions_cannot_both_be_claimed() {
 
 #[test]
 fn measurements_round_trip_and_reject_unbound_or_contradictory_data() {
-    for id in Registry::embedded().ids() {
-        let p = Registry::embedded().get(id).unwrap();
+    for id in super::observations().ids() {
+        let p = super::observations().get(id).unwrap();
         let json = serde_json::to_string(p).unwrap();
         assert_eq!(serde_json::from_str::<Profile>(&json).unwrap(), *p);
         assert!(!json.to_lowercase().contains("aegis"));

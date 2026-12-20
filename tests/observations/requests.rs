@@ -1,7 +1,7 @@
 use super::*;
 
 fn data() -> ProfileData {
-    Registry::embedded()
+    super::observations()
         .get(ProfileId::new(
             Browser::Chrome,
             Version::new(158, 0, 8127, 88),
@@ -87,7 +87,7 @@ fn finite_request_values_still_require_their_own_hashed_surface_source() {
 
 #[test]
 fn variable_padding_orders_require_their_own_source_bound_samples() {
-    let mut data = Registry::embedded()
+    let mut data = super::observations()
         .get(ProfileId::new(
             Browser::Edge,
             Version::new(119, 0, 2151, 97),
