@@ -33,8 +33,9 @@ Observed alternatives make no prediction about future packets.
 ## Inspecting schema 2 TOML
 
 `schema2::parse_profile` reads up to 64 KiB of transport configuration.
-It checks unknown fields, canonical versions, dates, TLS code points and
-cross-field constraints. This format is separate from the measured JSON model.
+It rejects unknown fields, invalid versions and dates, unsupported TLS code
+points and inconsistent field combinations. The [schema definition](src/schema2/schema/mod.rs)
+lists the required fields. Each nested section has its own typed definition. This format is separate from the measured JSON model.
 `ParsedProfile::validate_family` applies Chromium, Gecko or WebKit rules.
 `stock_violations` reports reference stack limitations independently.
 For Edge and Opera, use `matches_reference` with a trusted measurement to

@@ -1,11 +1,12 @@
 # Fingerprint implementation
 
-`tls.rs`, `tls_parse.rs` and `ja3.rs` own the original TLS record parser,
-SNI views and JA3/JA3S helpers. Core reexports those implementations.
-`family.rs` owns the bounded product ClientHello normalizer and JA4 computation;
-the measurement tool reexports it. `lib.rs` retains the original facade.
+The `verify` feature exposes these offline parsers. `tls.rs` reads TLS records
+and extensions. `tls_parse.rs` handles server name views. `ja3.rs` produces
+JA3 and JA3S identifiers. MD5 here identifies a fingerprint and provides no
+integrity or authentication guarantee.
 
-Parsing contracts differ between the historical record helpers and the bounded
-family parser; preserve those contracts when maintaining the implementations.
-The MD5 output is a JA3 identifier, not an integrity or authentication mechanism.
-See the [public guide](../README.md) for limits and examples.
+`family.rs` normalizes bounded ClientHello inputs and computes JA4.
+The record helpers and the family parser accept different input formats.
+A successful parse does not qualify an observation for the embedded registry.
+
+See the [public guide](../../README.md) for limits and examples.
