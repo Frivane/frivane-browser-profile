@@ -69,15 +69,18 @@ pub fn group_id(name: &str) -> Result<u16, String> {
 }
 
 pub fn decode_hex(text: &str) -> Result<Vec<u8>, String> {
-    let text = text.trim();
-    if !text.len().is_multiple_of(2) {
-        return Err("preface fixture hex has an odd length".into());
+    if !text.is_ascii() || !text.len().is_multiple_of(2) {
+        return Err("hex body must contain pairs of ASCII digits".into());
     }
-    (0..text.len())
-        .step_by(2)
-        .map(|index| {
-            u8::from_str_radix(&text[index..index + 2], 16)
-                .map_err(|_| "preface fixture is not hex".to_string())
+    text.as_bytes()
+        .chunks_exact(2)
+        .map(|pair| {
+            let digit = |b: u8| {
+                (b as char)
+                    .to_digit(16)
+                    .ok_or_else(|| "invalid hex digit".to_owned())
+            };
+            Ok((digit(pair[0])? * 16 + digit(pair[1])?) as u8)
         })
         .collect()
 }

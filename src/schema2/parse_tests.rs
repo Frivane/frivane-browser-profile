@@ -288,3 +288,17 @@ fn oversized_text_is_refused_before_toml() {
     let text = format!("{SAMPLE}#{}", " ".repeat(MAX_PROFILE_TEXT));
     assert!(parse_profile(&text).unwrap_err().0.contains("64 KiB"));
 }
+
+#[test]
+fn bad_input_returns_an_error_before_family_checks() {
+    refused("00ff", "aéa");
+    refused("00ff", " 00ff ");
+    refused("2026-11-16", "2026-02-29");
+    refused("140.0.6074.18", "140.0.6074.4294967296");
+    refused("alpn = [\"h2\", \"http/1.1\"]", "alpn = [\"\"]");
+    let parsed = super::parse_profile(SAMPLE).unwrap();
+    assert!(parsed
+        .stock_violations()
+        .contains(&"tls_more_than_two_key_shares"));
+    assert!(parsed.validate_family().is_err());
+}

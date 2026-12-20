@@ -72,7 +72,7 @@ fn check_version(family: Family, version: &str) -> Result<(), ProfileError> {
         Family::Firefox | Family::Safari => (2..=3).contains(&parts.len()),
     };
     let canonical = parts.iter().all(|part| {
-        !part.is_empty()
+        part.parse::<u32>().is_ok()
             && part.bytes().all(|b| b.is_ascii_digit())
             && (part.len() == 1 || !part.starts_with('0'))
     });
@@ -93,11 +93,27 @@ fn check_date(date: &str) -> Result<(), ProfileError> {
         && b.iter()
             .enumerate()
             .all(|(i, c)| i == 4 || i == 7 || c.is_ascii_digit());
-    if shape {
+    if shape && calendar_date(date) {
         Ok(())
     } else {
         Err(err("measured_on must be YYYY-MM-DD"))
     }
+}
+
+fn calendar_date(date: &str) -> bool {
+    // All ten bytes have already been checked for the ASCII date shape.
+    let year = date[..4].parse::<u16>().unwrap();
+    let month = date[5..7].parse::<u8>().unwrap();
+    let day = date[8..].parse::<u8>().unwrap();
+    let leap = year.is_multiple_of(4) && (!year.is_multiple_of(100) || year.is_multiple_of(400));
+    let last = match month {
+        2 if leap => 29,
+        2 => 28,
+        4 | 6 | 9 | 11 => 30,
+        1..=12 => 31,
+        _ => return false,
+    };
+    year != 0 && (1..=last).contains(&day)
 }
 
 fn has_repeat<T: PartialEq>(items: &[T]) -> bool {
@@ -172,8 +188,11 @@ fn check_hello(p: &BrowserProfile, h: &TlsHello, quic: bool) -> Result<(), Profi
     }
     check_extension_order(&h.extension_order).map_err(|e| fail(&e))?;
     check_ech(&h.ech_grease).map_err(|e| fail(&e))?;
-    if h.alpn.is_empty() || has_repeat(&h.alpn) {
-        return Err(fail("alpn empty or repeated"));
+    if h.alpn.is_empty()
+        || has_repeat(&h.alpn)
+        || h.alpn.iter().any(|id| !(1..=255).contains(&id.len()))
+    {
+        return Err(fail("invalid or repeated alpn"));
     }
     if has_repeat(&h.cert_compression) {
         return Err(fail("repeated cert_compression"));
@@ -233,7 +252,7 @@ fn check_extension_order(order: &ExtensionOrder) -> Result<(), String> {
                     ExtSlot::Grease => None,
                 })
                 .collect();
-            if ids.is_empty() || ids.len() > MAX_LIST || has_repeat(&ids) {
+            if ids.is_empty() || slots.len() > MAX_LIST || has_repeat(&ids) {
                 return Err("fixed extension order needs 1 to 32 distinct types".into());
             }
             Ok(())
@@ -285,6 +304,11 @@ fn check_quic(p: &BrowserProfile) -> Result<(), ProfileError> {
             return Err(err("quic.transport: version_information.available"));
         }
     }
+    if ids.iter().any(|id| *id >= 1 << 62) || p.quic.initial.scid_len > 20 {
+        return Err(err(
+            "QUIC parameter id or source CID exceeds its wire limit",
+        ));
+    }
     if p.quic.initial.datagram_size < 1200 {
         return Err(err("quic.initial: datagram_size below 1200"));
     }
@@ -300,7 +324,7 @@ fn check_http2(p: &BrowserProfile) -> Result<(), ProfileError> {
     if has_repeat(&settings) {
         return Err(err("http2: repeated SETTINGS id"));
     }
-    if h.first_stream_id.is_multiple_of(2) {
+    if h.first_stream_id > 0x7fff_ffff || h.first_stream_id.is_multiple_of(2) {
         return Err(err("http2: client streams are odd"));
     }
     let kinds: Vec<_> = h.requests.iter().map(|shape| shape.kind).collect();
